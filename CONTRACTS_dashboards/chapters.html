@@ -1,0 +1,3692 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CONTRACTS | Chapter Reader</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+body{
+  margin:0;
+  background:radial-gradient(circle at top,#1a1605,#080a0f 60%);
+  color:#f5f3c7;
+  font-family:Inter,sans-serif;
+  display:flex;
+  min-height:100vh;
+}
+
+/* Sidebar */
+aside{
+  width:280px;
+  background:linear-gradient(180deg,#0e1006,#07090d);
+  border-right:1px solid #3b3208;
+  padding:1.5rem;
+  box-shadow:inset -2px 0 10px #000;
+}
+
+/* Chapter buttons */
+button{
+  width:100%;
+  background:linear-gradient(180deg,#141203,#0b0d12);
+  color:#facc15;
+  border:1px solid #5c4b12;
+  padding:.8rem 1rem;
+  margin-bottom:.6rem;
+  cursor:pointer;
+  border-radius:10px;
+  font-family:Cinzel,serif;
+  letter-spacing:.05em;
+  box-shadow:0 0 8px #facc1520;
+  transition:.25s;
+}
+button:hover{
+  background:linear-gradient(180deg,#facc15,#caa10a);
+  color:#000;
+  box-shadow:0 0 18px #facc15aa;
+  transform:translateY(-1px);
+}
+
+/* Main reading area */
+main{
+  flex:1;
+  padding:3rem;
+  max-width:900px;
+  margin:auto;
+}
+
+/* Chapter title */
+h2{
+  font-family:Cinzel,serif;
+  font-size:2.2rem;
+  color:#fde68a;
+  text-shadow:0 0 12px #facc1560;
+  margin-bottom:1.5rem;
+}
+
+/* Chapter text */
+p{
+  line-height:1.9;
+  color:#e5e7eb;
+  font-size:1.05rem;
+  background:linear-gradient(180deg,#0f1106,#080a0f);
+  padding:2rem;
+  border-radius:14px;
+  border:1px solid #3b3208;
+  box-shadow:
+    inset 0 0 20px #000,
+    0 0 25px #facc1520;
+}
+</style>
+</head>
+
+<body>
+<aside>
+  <button onclick="load(1)">Chapter 0 — The Encounter</button>
+  <button onclick="load(2)">Chapter 1 — Revenge's Trigger</button>
+  <button onclick="load(3)">Chapter 2 — The Pure Ruby</button>
+  <button onclick="load(4)">Chapter 3 — Keep the Balance</button>
+  <button onclick="load(5)">Chapter 4 — Future's Error</button>
+  <button onclick="load(6)">Chapter 5 — Day Ended</button>
+  <button onclick="load(7)">Chapter 6 — Creativity Sparks</button>
+  <button onclick="load(8)">Chapter 7 — Tears of Blood</button>
+  <button onclick="load(9)">Chapter 8 — The Imperfect Fate</button>
+  <button onclick="load(10)">Chapter 9 — My Final Requiem</button>
+  <button onclick="load(11)">Chapter 10 — Godslayer</button>
+</aside>
+
+<main>
+  <h2 id="title">Select a Chapter</h2>
+  <p id="text">Choose a chapter to begin reading.</p>
+</main>
+
+<script>
+const chapters = {
+  1: {
+    t: "Chapter 0 — The Encounter",
+    c: `TOKUNAWA — 10:23 PM | August 16th, 2048
+
+EXT. STREET — NIGHT
+
+A car ROARS past the camera. Cut simply to a quiet peaceful farm field with a house in the middle. With the field featuring one figure, cropping.
+
+That figure shows to be one tall, brown-haired with simple white t-shirt and black trousers.
+
+Akio Jager.
+
+Akio (sighs):
+Man.. It’s already 10pm or something.. I probably should be heading to sleep.
+
+Akio looks back at the house and back at the field’s ground
+
+Akio:
+Maybe just a little bit more..
+
+Akio continues to do his farming things. Till suddenly. A fire erupted on one side of his farm.
+C
+haos erupts inside the café. Shouting. Screaming.
+
+Akio (startled):
+ ...What the FUCK?
+
+Unknown Voice (panicked):
+ I SAID I’M DONE WITH YOUR CRAP! LEAVE ME ALONE!
+
+Another Voice (calm, sinister):
+Time is up, y’know, you ghost-obsessed bastard. If you’re planning to give up like this. Might as well be better off dead
+
+Unknown Voice (furious):
+Maybe because the mission is to hunt down a spirit that is IMPOSSIBLE TO TRACK?!!
+
+Sinister Voice (tense):
+Do you want to be with the spirit then?
+
+Unknown Voice (nervous):
+Don’t.. You even fucking come near me.
+
+Sinister Voice:
+ Oranto... Don’t forget I’ve given you abilities. What is there for you to be scared of? 
+
+Oranto:
+The abilities are only meant for fighting.. Sick in the fucking head..
+
+Oranto tries to flee, but a glowing hand bursts from a portal, grabbing him by the throat. He’s lifted off the ground, gasping.
+
+Sinister Voice (cold):
+ I don’t need you anymore.
+
+A radiant, divine sword materializes in the woman’s hand. She drives it into Oranto’s chest.
+
+Oranto (screaming):
+ AUGHHHH!
+
+Sinister Voice:
+Perish.
+
+Oranto’s soul is drained, most of his abilities consumed. She kicks his limp body aside and summons a storm of spears from the sky. 
+
+Akio runs in, and points his revolver at Aegis.
+
+Akio (shouts):
+Get the actual fuck out of my field. Or else I’ll blow your heads out right fucking now.
+
+The woman turns, intrigued by his indifference.
+
+Sinister Woman (cold):
+ Interesting...
+
+She leans in closer. Her red hair glows under the streetlight. 
+
+Aegis (gentle smile):
+What’s a pretty boy like you doing here?
+
+Without hesitation, Akio pulls the trigger and shoots the revolver at Aegis’ head.
+
+But without a second, Aegis disappeared??
+
+Akio (confused):
+The fuck?-
+
+A glowing sword appears right next to Akio’s throat, with Aegis being behind holding the sword.
+
+Aegis (gentle smile):
+How cruel.. Is this how you talk to women?
+
+Akio:
+Don’t you fucking dare… Who. are. you.
+
+Aegis:
+ Call me Aegis. Or Grace, if you prefer.
+
+Akio:
+What the fuck are you doing here?
+
+Aegis:
+Saw that guy over there?
+
+Points at Oranto’s unconscious body
+
+Akio:
+What happened? And why my farm field out of all places.
+
+Aegis:
+Simply, he didn’t obey and follow the deals we’ve made. Oh wellll.. Speaking of that, you haven’t answered my question
+
+Akio:
+Which one?
+
+Aegis:
+What’s a poor soul like you doing here? Farming all alone at night.. You live alone?
+
+Akio:
+Well I used to work for the Tokugawa Field Corp.. but welllll, too much work. I decided to just be a normal farmer and sell some crops or rice for some extra money.. To provide for my family.
+
+Aegis:
+Oh?.. a single dad I see? Want me to be your wife?
+
+Akio:
+I’ll fucking blow your heads out for real this time. Stop.
+
+Aegis (smirking):
+Well.. guess what? I do have money to share to you. But I need something first.
+
+Akio turned his head instantly at her
+
+Akio:
+What is it?
+
+Aegis:
+ A few tasks. Missions, really. You’re perfect for them.
+
+Akio:
+ What kind of missions?
+
+Aegis (grinning):
+ Let’s just say... lucrative ones. BUT DON’T WORRRYY!! You’ll be rich in no time!
+
+Akio:
+ How much are we talking then?
+
+Aegis:
+ As much as you need.
+
+Akio:
+ ...Huh.
+
+Aegis (wicked smile):
+ I’ll help you fix those mistakes.
+
+Akio:
+How?..
+
+Aegis:
+ Now.
+
+She pulls out her hand, glowing faintly with red flame.
+
+Akio:
+ What the hell is that?
+
+Aegis:
+ A pact. This is the first step of getting rich. Shake my hand, and we shall begin.
+
+Akio:
+ This isn’t some scam, right? What kind of witchcraft-
+
+Aegis (cold):
+ Shake. Or walk away.
+
+Akio (nervous):
+ Alright, alright!
+
+They shake hands. Aegis scribbles something on a note and hands it to him.
+
+Aegis:
+ Meet me here later, cutie.
+
+Akio (grimacing):
+ Don’t call me that.
+
+Aegis (playful):
+ Whatever you say.
+
+Aegis walks towards Oranto’s body, lifts him up, and carries him
+
+Aegis (playful):
+I’ll be waiting
+
+Aegis walks away.
+
+Akio stares at the note.
+
+Akio (sighing):
+ At least it’s nearby...
+
+Akio turned to look at the side of the farm that was ruined earlier, to see that it’s… back to normal???
+
+Akio (surprised):
+What the hell? I swear it was all ruined and destroyed..
+
+Akio stares at Aegis who is walking away slowly
+
+Akio:
+That woman has quite an ability.. The government perhaps..
+
+EXT. INSIDE AKIO’S HOUSE – NIGHT
+
+Akio walks inside the house and goes to his son’s room.
+
+Akio:
+Dameon?.. Are you still awake?
+
+Inside the room, it appears to be Dameon, his son, sleeping peacefully on the bed without a care in the world
+
+Akio (sigh):
+Nevermind..
+
+Akio closes the door quietly and goes back to his room
+
+When Akio’s inside, he sat down on his bed
+
+Akio:
+Let me read this..
+
+< [ GRACEFILLED’S OFFER ] >
+SIGN HERE: 
+“ I did not seek Aegis.
+She found me.
+Her voice was not temptation; it was inevitability. A whisper that promised power, desire, and salvation, but carried the weight of extinction.
+MY TERMS
+I must obey every mission without deviation.
+I must surrender my mind, my sovereignty, my will.
+I must carry humanity’s survival on my shoulders, knowing each failure adds +1% to the extinction scale.
+We are not a hero.
+We are not chosen.
+Just a contractor, bound by cursed deals, carrying the weight of extinction.
+Every step you’ll take is a gamble.
+Every breath we draw is borrowed.
+And I know, if I fail once more, it will not just be my end.
+It will be the end of us all.
+Are you willing to sign?” -
+
+Akio sighed and hesitated on signing the paper
+
+Akio:
+Fuck this.. This is for my family..
+
+Akio has decided and signed the deal.
+
+Akio:
+Hopefully, this won’t backfire on me in the future. 
+
+Akio laid his back down on the bed, and drifts off to sleep.
+
+Timeskips to next morning.
+The scene shows Akio preparing himself before going out to the city of Chōwa
+Dameon walks up to Akio with a confused look
+
+Dameon:
+Dad? Where are you going?..
+
+Akio:
+Oh.. right. I’ll be going out to for work.
+
+Dameon:
+When did you even get a job? Normally you’ll be farming those rices?..
+
+Akio:
+Ehh, got an offer last night from someone, I might be going for a while but.. Promise me you can take care of yourself?
+
+Dameon:
+I’ll try..
+
+Akio:
+Got anything happened like an attack from a criminal or something, have this.
+
+Hands Dameon his revolver
+
+Akio:
+I’ll be going now. 
+
+Dameon:
+Kay dad.
+
+Akio:
+Love ya, son.
+
+Akio turned to smile at Dameon for a second before closing the door and walking off. A long long walk.
+
+MONTAGE – AKIO WALKING THROUGH THE CITY 
+After a long walk, Akio finally reached the first quarter of the city of Chōwa.
+
+12:26 PM August 16th, 2048. 
+Neon lights. Crowds. Rain. Akio takes a look at everything. 
+
+Akio:
+I feel like I don’t belong here.. Everything looks too futuristic.
+
+Akio continues on walking, trying to find the Gracefilled Headquarters.
+But finally after a long long time, Akio finally reached it. His destination.
+at a towering building, GRACEFILLED HEADQUARTERS.
+Akio arrives at a towering building, Gracefilled Headquarters.
+
+Akio:
+ So this is the place... Pretty damn huge.
+
+As he reaches for the door, he’s TELEPORTED inside immediately.
+
+INT. GRACEFILLED HQ – LOBBY – NIGHT
+A glowing, surreal lobby. 
+Akio (startled):
+W-who the fuck teleported me?
+
+Akio walks through, uncertain.
+
+INT. CRIMSON NEON ROOM – NIGHT
+
+Aegis sits cross-legged on a desk, humming.
+The door creaks open. Akio enters.
+
+Aegis (grinning):
+ You made it! Perfect...was half-convinced you’d just cast me away and pretend this never happened. But hey, good for you. Let’s cut to the chase.. what’s your name again?
+
+Akio:
+ Akio Jager.
+
+Aegis:
+ Didn’t think you’d show. Good. Let’s get to it.
+
+She tosses him a folder. Akio flips through it.
+
+Akio:
+ Assassinations? Bounties? This is insane.
+
+Aegis:
+ You heard it right! Figured you were quite a fighter there with our first interaction!
+
+Akio (groaning):
+Of course..
+
+Aegis (overly-excited):
+Butttt basically.. I’ll be explaining some things first, before we start. Like who’s your targets, where they are.. Who you should be aware of and never interact with.. And OH! The consequences of failing! My MOST favorite part ever!!
+
+Akio (groaning):
+This crazy woman.. Just spill the damn tea.
+
+Aegis:
+My apologies ahaha.. Alright so. First!
+
+The projector activated and shined behind Aegis
+
+Aegis:
+Since you’ve signed up in this company, you’ll be expecting some great things in reward whenever you successfully completed any mission I gave you! It could be anything like.. Hm.. money? Power? Any wish? Revive someone from the past? Anything you could desire.
+
+Akio :
+
+Interesting.. Carry on.
+
+Aegis:
+BUTTT! If you ever failed once. You’ll be losing something sadly. Based on how difficulty of the mission, it could be losing a limb.. A body part.. A family member.. Social status.. Hmm.. anything that is important to you.
+
+Akio :
+I don’t like the sound of that..
+
+Aegis (nervously):
+I KNOWW!! It sounds all terrible and all.. But think of it as a way to.. Motivate my employees! Y-yeah yeah..
+
+Akio (sarcasm):
+Yeah right.. Continue.
+
+Aegis:
+And this.
+
+A percentage pops up on the screen.
+HUMANITY EXTINCTION RATE:
+96%
+
+Akio (startled):
+THE FUCK IS THIS? WHY IS IT 96%???? IS THAT GOOD OR BAD?
+
+Aegis (playful):
+Now now.. Don’t panic. It’ll only be added up by 1% each time one of my employees failed. Andd as you can see, they already failed 96% times! Such simple tasks that they can’t even do..
+
+Akio (startled):
+What the actual fuck is wrong with you.. WHAT EVEN ARE YOU?? AREN’T YOU A HUMAN TOO??
+
+Aegis:
+I’ll keep that a secret for now.. Don’t worry about that though. It’s already too late to backout, run away right now and I’ll add the percentage up now.
+
+Akio (sigh):
+Fuck this shit.. Fine. 
+The projector screen changes, 10 characters being shown on the screen
+
+Akio:
+Who.. are those?
+
+Aegis:
+Your main objective! Only 7 of them, what do you think?
+Akio reads off the names of 7 targets
+
+Akio:
+Ethan.. Axel.. Arthur.. Banzai and Rivilar.. Hans.. Achi..
+
+Aegis (playful):
+BUTTT!! I might feel silly and add a little bit more targets to the list.. If only I felt generous
+
+Akio:
+Great.. More work.. And are you kidding me??? Why are some of the big names in this list?? Especially Axel and Achi?!! You think I can fight them off?
+
+Aegis (smirks):
+You never know if you never try..
+
+Aegis points at Ethan that is being portrayed on the projector screen
+
+Aegis (playful):
+I’ll start with only one target first, to see if you can handle the rest.. First target: Ethan Hayes. Codename: Detonator.
+
+Akio (shocked):
+ That psycho? You think I’m asking for a fucking death wish?!
+
+Aegis:
+ Yep. But don’t worry, he’s all locked up in a prison, right? He’s all vulnerable and weak
+
+Akio:
+ So I just... walk in and kill him?
+
+Aegis:
+ Exactly, waltz in and slit his throat cut open. Oh, and this..
+
+She straps a body-cam to his chest.
+
+Akio:
+ What the hell?!
+
+Aegis:
+ Live-streamed. Insurance. Entertainment.
+
+Akio:
+ You’re broadcasting this?! LIVE?!!
+
+Aegis (smirks wide):
+ Of course. You’re the star now. It’s needed anyways as this is the fight that is the one that’ll determine humanity’s fate, lose all 4 times and humanity is dead. Sooo this’ll probably catch a lot of interest of mankind, even catching fear in their eyes. 
+
+Aegis laughs maniacally 
+
+Aegis:
+ISN’T THAT WHAT YOU WANNA SEE?!! Seeing the fear in their eyes while begging and praying for your victory!!
+
+Akio (sigh):
+You’re sick in the fucking skull..
+
+Aegis (teasing):
+ Sure, grandpa. It still pays you well if you followed my orders.
+
+Akio (annoyed):
+Plus, isn’t Ethan residing in the States of Consulvia? That’s like so far away from Tokunawa here.
+
+Aegis (cheerfully):
+Either I teleport you there.. ORRRR you could travel on your own, a fun adventure!
+
+ Akio (sighed):
+Guess I’ll just let you teleport there.
+
+Aegis gave him a bright smile, but later change the projector scene, showing 10 members of.. The Ten E.
+Akio tilts his head in confusion
+
+Akio (confused):
+Who are those?..
+
+Aegis:
+A group of 10 that was formed to rebel against me.. They’re weak and annoying, and likes to interfere with my employees from doing the missions.. AND the most annoying part is that they like to try their useless efforts on killing me.
+
+Akio (confused):
+Isn’t that just them increasing the chances of humanity’s extinction?..
+
+Aegis:
+I KNOW RIGHTTT??!! Theyre bad guys! If you ever encountered one of them, don’t ever bother interacting nor look at them in the eye, I don’t want any trouble with them.
+
+Akio:
+Got it.. I’ll keep that in mind.
+
+Aegis:
+Anyways.. There’ll also be a timer whenever you’re doing these missions, to make sure you ain’t gonna keep the mission going for a week cause of your laziness. Got it?
+
+Akio:
+Mhm.
+
+Aegis:
+Then I probably got nothing else to say.. You can go now.
+
+Akio:
+Wait.. just like that??
+
+Aegis:
+Just go prepare yourself for the mission, it’ll be in about a few minutes. And I’ll teleport you to the closet destination to your target.
+
+Akio (sighed):
+Kay.
+
+Akio walks out of the office
+As he walks out, the scene transitions to a prison cell.
+
+INT. HIGH-SECURITY PRISON – NIGHT
+Inside a solitary cell, ETHAN HAYES lies on his bed, staring at the ceiling. Lost in thought.
+
+Ethan (quiet):
+ Ugh... I swear to god.. Vandal, when I’m out of this cell you are so dead..
+
+He storms to the bars, gripping them furiously.
+
+Ethan (yelling):
+ HEY! YOU BALD-HEADED BUREAUCRATS! LET ME OUT, I NEED TO TAKE HIS HEAD AND FUCKING SEND HIM TO HELL!!
+
+Guard 1:
+You are not going anywhere, you nearly broke down one of the base of the G. Operative.
+
+Guard 2:
+You’re too dangerous to be let out. This cell is where you deserved to be in.
+
+Guard 1:
+Got it.. Blonde white boy?
+
+The guard smacks Ethan with a baton on the head.
+Later the guards started laughing at Ethan outside the cell.. But suddenly.
+
+A soft echo of footsteps approaches. A figure emerges from the shadowy corridor, Calm. Clock-themed accessories shimmer in the dim light.
+
+Guard 2:
+W-Who.. Who are you?
+
+Guard 1:
+What’s a Vaultstruct Employee doing here?!!
+
+The figure walks up calmly to one of the guard, and..
+Kicks the guard away in a speed of light, unexpected
+
+Guard 1:
+UGHHH!!-
+
+The guard was sent flying away to a random cell.
+
+Guard 2:
+HANDS UP IN THE FUCKING AIR
+
+The figure calmly looks back before he shoots
+The guard point his gun at the figure and shoots without hesitation
+
+Guard 2:
+FUCKING GOT YOU!!
+But the figure noticed and deflected all the bullets, in an instant, reflected back at the guard.
+
+Guard 2:
+T-the.. fuck…
+The guard trembles and falls to the ground, bleeding.
+
+??? (concerned):
+I probably gave myself too much trouble with this one..
+
+The strange figure walks up to Ethan’s cell and looks at him
+
+Ethan (confused):
+ Who the hell...? What’s with the weird rose dipshit?
+
+???:
+ Rude. But charming. I like that about you. 
+
+The strange figure uses one of his hand and grips the prison bars gently.
+
+Welt:
+The name’s Uzziah Cellowelt.. But you could call me Welt.
+
+Ethan:
+ Don’t care. You gonna trauma dump or bust me out?
+
+Welt:
+Don’t worry.. Exactly why I’m here. You’re getting out. But not just to escape, to unleash. I want you to go wild. 
+
+Ethan (grins):
+You really gonna bust me out?? I’m a threat to mankind now though.. You’ve lost your fucking mind.
+
+Welt:
+I wouldn’t be doing this, as I’ve already got a reputation I wanna protect. But this time I just want to get rid of anyone who’s a Gracefilled Employee. Could you do that?
+
+Ethan (confused):
+Gracefilled?.. Do I got a bounty on my head now?
+
+Welt:
+Appears so, sorry to hear that. Blonde boy. Consider this as we’re working together from now on.. I saved you from being brutally murdered without any self-defense, and you’ll do something for me in return. 
+
+Ethan (grins):
+You got yourself a deal, nerd.
+
+Welt:
+here's your key to freedom.
+
+Welt casually places another hand on the prison bars. And grips it tightly with immense strength and breaks it.
+Ethan steps out. Welt tosses him his old, customized weapons.
+
+Welt:
+Figured these were your clothes and weapons before you got locked up.. yeah?
+
+Ethan:
+You know me so well eh..
+
+Welt:
+Don’t mention it. I’l head off now, I don’t want anyone to know I’ve just set a criminal free. Cause as much chaos to the Gracefilleds for me.
+
+Welt walks away, waving his hands
+
+Ethan (smiling like a madman):
+I’ll do that gladly..
+
+EXT. PRISON YARD – TIMESKIP LATER
+
+The prison is in ruins. Flames dance over collapsed watchtowers. Smoke clouds the sky.
+Ethan walks out, unharmed, smiling ear to ear covered in soot, but victorious.
+
+Ethan (laughs):
+ Now that’s more like it.
+
+INT. AEGIS’S OFFICE – NIGHT
+
+Akio walks in the office without saying anything and sits down infront of Aegis’ desk.
+
+Aegis:
+Alright Akio.. since you’re here I assume..
+
+Akio:
+Hm?..
+
+Aegis:
+Ready for your first, mission?
+
+Akio:
+I.. guess so.. How will I go?
+
+Aegis:
+Like I said, Ethan or so, your target is at a prison.. My plan for you is just waltz in and slit his throat open, right in there.. Got it?
+
+Akio:
+Sounds brutish and crude.. But whatever..
+
+Aegis:
+Alright, I’ll put on a 3 hour timer.. Sounds good? Or do you want more.
+
+Akio:
+Sounds about right.. It’s just going into a prison and kill him. 
+
+Aegis:
+I’ll snap you there now..
+
+Akio:
+Oh uh.. Alright..
+
+Aegis stood there with a blank smile, just staring into Akio’s soul
+Aegis just stood there, pausing for a while
+Akio:
+So uh.. Are you gonna teleport me now or?-
+
+Aegis interrupts him and snaps her fingers.
+FLASH!
+
+Akio vanishes.
+
+Aegis:
+And so, here comes the massacre.
+NEXT TO CHAPTER 1.`
+  },
+
+  2: {
+    t: "Chapter 1 — Revenge's Triggers",
+    c: `STATES OF CONSULVIA — 12:56 PM | August 16th, 2048
+EXT. RUINED PRISON – NIGHT
+
+Akio stands at the edge of a devastated prison yard. Scorched corpses litter the ground. Smoke hangs thick in the air.
+
+Akio (stepping through the wreckage, weary):
+ Someone was here… and someone made a massacre of it.
+ But who? That kind of devastation.
+It’s definitely Ethan for sure.. What am I thinking..
+
+He kneels beside a charred body, inspecting the remains.
+ 
+Akio (muttering):
+ Burnt alive. Precise. Ruthless. Even the guards were no match...
+ He's still out there.
+ This is bad.
+
+EXT. CITY STREETS – NIGHT
+
+A motorcycle tears through the city. ETHAN HAYES rides fast, eyes scanning the horizon.
+Akio spots movement in the distance, a familiar silhouette speeding away.
+
+Akio (checking his photo):
+ No way... That’s him. Jackpot.
+
+He sprints toward Ethan’s path, adrenaline surging.
+ 
+Ethan (startled):
+ Who the hell-?
+
+Akio launches forward, fist connecting hard to Ethan’s face, Ethan flies off the bike, skidding across the pavement.
+
+Akio (coldly):
+ Bingo.
+
+Ethan groans, rising with a grin that doesn’t reach his eyes.
+ 
+Ethan:
+ Who the fuck are you.. Thinking you can punch me just like that..
+
+Akio:
+ That was the idea.
+
+Ethan (laughing through pain):
+ You punch like a truck, but it’s gonna take more than that. 
+
+Akio:
+ Big talk. Let’s see you back it up.
+
+Ethan (smirks):
+Cause you fool, you’re in my territory.
+
+Suddenly, Ethan hits a button, BOOM! An explosion erupts behind Akio, hurling him backward.
+
+Ethan (shouting):
+ Fair fight? In your dreams!
+
+Ethan laughs maniacally.
+
+Before he can trigger another device, a gunshot rings out, and Akio fires, barely missing
+
+Akio:
+ No dream.. just a bad aim.
+
+Ethan (looking down at his bleeding hand):
+ You almost had me...
+
+Another bullet slices through the air, Ethan pulls out his fire axe and swings it, cleaving it mid-flight.
+
+Ethan:
+Is that all you fucking got.. Just bullets?
+
+Ethan reaches for something in his backpack behind him
+
+Akio:
+What are you doing..
+
+Ethan suddenly hurls a barrage of grenades. Akio’s instinct starts dodging like lightning, but the final blast catches him, CRASH! He slams into a building
+
+Ethan:
+Tch.. That was just a gentle explosion.
+
+Akio is lying against the building’s wall, coughing up blood
+
+Akio (groaning, internal monologue):
+ Dammit… This guy, his explosions are unreal.
+ So this is the “Walking Disaster”?
+ Wherever he goes, destruction follows… That’s fun..
+
+Akio (smirking through the pain):
+ You’re one hell of a smart-aleck, you know that?
+
+Ethan (mocking):
+ Appreciate it, deadbeat priest.
+
+Ethan mockingly throws another grenade at Akio
+Akio dodged before the grenade landed where he was
+
+Akio:
+ How come, every damn time, you’ve got the upper hand?
+
+Ethan:
+ Simple.
+ Because I am the upper hand.
+
+He slams another button, Akio’s footing EXPLODES beneath him.
+The explosion sends Akio flying away once again, making Akio land roughly on the ground
+
+Akio:
+ That’s enough, dammit!!
+
+Ethan (grinning widely):
+ Oh, I’m just warming up.
+ This fight? Look at the sun.
+
+Ethan points at the sky.. It's still dark.
+
+Ethan (grinning widely):
+  It ends when the sun rises for sure.
+
+He CHARGES with his axe raised, mid-swing, 
+
+SLOW MOTION: FADING TO BLACK
+
+INT. AKIO’S BLOODSTREAM – SURREAL
+
+Cells surge with adrenaline, echoing the chaos outside.
+
+Ethan swings his fire axe.
+Akio dodges with ease. Another swing. Another dodge.
+
+Ethan (swinging his fire axe):
+ Not bad...
+
+Akio dodges with ease. Another swing. Another dodge.
+
+Ethan (irritated):
+You coward stop fucking dodging!!
+
+Akio counters with a punch straight to Ethan’s jaw, making Ethan steps back trembling
+
+Akio (quiet):
+My turn.
+
+then unleashes a blinding flurry of punches.
+Ethan grips Akio’s fist mid-barrage 
+
+Ethan (irritated):
+My turn hasn’t ended, dipshit.. Cheater..
+
+hurls a stick grenade between them, BOOM!
+Akio staggers but steadies himself instantly.
+Ethan grins, charges, and slashes with his fire-axe. Akio coughs blood, drops to one knee.
+
+Akio (rasping):
+ You're really starting to piss me off...
+
+He raises his revolver, fires at a building, 
+
+Ethan (laughs):
+Where the fuck are you aiming, loser?
+
+RICHOCHET, the bullet slams into Ethan’s arm.
+Ethan trembles and grips his injured arm tightly
+
+Ethan (gritting his teeth):
+ Not bad... again.
+Akio aims again, CLICK, empty.
+
+Akio:
+ Damn it...
+
+Ethan (knocking the gun away):
+ Enough of the toys.
+
+Ethan kicks Akio away with a kick in the face
+Ethan presses the switch again, exploding the area where Akio was being sent away
+BOOM! The explosion sends Akio high up in the air
+
+Akio:
+AURGHHHH!!-
+
+Ethan quickly runs to Akio where he was about to fall
+When Akio came down lower, before he fell, Ethan sends a punch straight to Akio’s face, sending Akio away to a building again. 
+Akio’s head against the wall, blood everywhere.
+Ethan scoffs
+
+Ethan:
+That bullet hurt y’know..
+As Ethan press his switch, Akio on instinct immediately dodges the explosion
+As he dodges, he immediately rushes to Ethan before he could press it again and tackles him
+
+Akio (shouts):
+ENOUGH
+
+Ethan:
+LET ME FUCKING GO-
+
+Ethan about to push Akio away with a quick punch but
+Akio dodges the punch and goes behind Ethan and grab the hand that was holding the switch tight grip and steals the switch
+
+Ethan:
+DIPSHIT
+
+Ethan kicks Akio away, but now Akio has his switch.
+
+Akio (panting):
+I got your damn toy now..
+
+Akio throws the switch down to the ground and crushes it with his feet roughly.
+
+Akio:
+No more games.
+
+Ethan shrugs and smirks
+
+Ethan:
+ Fine by me.. Fight me fair then, c’mon.
+
+Ethan enters a stance. 
+
+Akio (pulling a tanto blade from his coat):
+ I like that spirit, you damn brat.
+
+They CHARGE, Ethan swings first, Akio dodges and counters. The blade sinks into Ethan’s back.
+Ethan retaliates with wild chops, missing. Akio DASHES, behind him.
+Ethan senses, parries, and unleashes a storm of slashes.
+Akio staggers but manages to catch up and parries every single blow with the tanto, still riddled with fresh wounds.
+
+Ethan (mocking):
+ You're older, but I expected way more...
+
+Akio lands a brutal punch to his face. They both stand, bloodied.
+
+Ethan (panting):
+ You look good in red. Keep it that way...
+Ethan coughs out blood.. And looks up at Akio
+
+Ethan:
+ Why do you want me dead so badly?
+ What did poor little me ever do?
+
+Akio (coldly):
+ You’ve committed countless crimes. You deserve the flame.
+
+Ethan:
+ I didn’t even know. So was I being overthrown and trying to justify myself.. Is a crime?
+
+Akio:
+That is not an excuse.
+
+Ethan (smirking):
+ Maybe.. Maybe... I have a reason. Maybe not.. Just like you.
+Akio pauses. He stiffens
+
+Ethan:
+ Me and You? We’re spitting image, why are you doing this?
+
+Akio (whispers):
+ I... I...
+
+Ethan (arms crossed):
+ Say it.
+
+Akio:
+I have a reason, and that is to carry on the fate of humanity. And my family. Unlike you.
+He TELEPORTS, BARRAGE OF STABS, faster than the eye can follow.
+
+Akio:
+ I’m ending this.
+
+Ethan groans, rips the blade from his own wound, tosses it back.
+
+Ethan:
+ Greedy pig. Gold-chaser. Trickster hunter.
+
+Suddenly, he hurls the fire axe, Akio dodges and does an elbow punch to Ethan’s nose
+Ethan staggers and steps back.
+
+Ethan (panting):
+ I’m out of tricks... You win...
+
+Akio smirks, ready for the finishing blow, until
+
+Ethan (yells):
+ OVER MY DEAD BODY!
+
+He bolts, then halts, holding a fire grenade
+
+Akio:
+ Are you planning to roast yourself?
+
+Ethan:
+ Just you.
+
+He drops the grenade, a big fire erupt.
+
+Akio watches from afar.
+ 
+Akio (smirks):
+ Looks like I won.
+
+BOOM! Ethan ambushes from behind, flames coating his fists
+
+Ethan (yells):
+
+EATTT THISS
+
+Ethan lands a powerful punch to Akio’s back, sends Akio flying.. Burning his skin too
+Akio looks back to see his back side of the shirt burnt
+
+Akio:
+ Why the hell do your fists burn?
+
+Ethan (fierce):
+ I fused fire into them. Duh..
+ What are these? Poisonous gas huh?
+
+Akio:
+Getting annoying now..
+
+Ethan punches. Akio tries to counter, but fails. Ethan does a chop on Akio, then uppercuts, LAUNCHES Akio across the battlefield.
+
+Akio immediately gets back on his ground
+
+Akio (spitting blood):
+ A fist-fight, then?
+
+Both retreat, glare. They rise into mirrored stances—flames flickering, bodies trembling.
+
+SLOW MOTION: FADING TO BLACK
+
+FLASHBACK ENTER; THE HAYES
+
+Ethan was around 13 years old
+Ethan was just walking back home from watching his father, Jack Hayes, play in a big soccer league.. As he headed at the front of his town
+
+Ethan:
+Dad? Can I go play some soccer for a second? I promise I’ll be back quickly!
+
+Jack:
+Okay okay fine.. Just don’t come home late, your mother will kill me. 
+
+Ethan:
+Thanks dad!!
+
+Ethan runs off to the nearby soccer field he likes to play all the time
+
+Jack:
+Have fun..
+
+Timeskip, Scene cuts to Ethan playing soccer
+Scenes showing multiple cuts of Ethan playing seriously and well too
+Ethan is celebrating each goal he scored
+Each goal he scored, hat-trick, Ethan seemed to be playing worse and worse cause he was getting satisfied but.
+It was the time when Ethan felt the most alive, like he was closer to achieving his dream, to be like his dad and make it in the pro league.. but.
+All those will come to an end when someone near Ethan’s age, enters the field.
+
+???:
+OI! You! The blonde one!
+
+Ethan looks over at him
+
+Ethan:
+You mean me?..
+
+???:
+Obviously, dumbass. Who else?
+
+Ethan:
+Speak to me with real man words.. Not devilish words..
+
+???:
+I don’t give a damn. Who do you think you were earlier anyway.. Being all so happy and all.
+
+The figure points and laughs at Ethan
+
+???:
+It pisses me off so much on how happy you are while playing.. You’re not taking soccer seriously like you should.
+
+Ethan:
+Well I scored a hat-trick today.. Shouldn’t someone be happy?
+
+???:
+That is so not not-like pro attitude. You’re supposed to keep going aren’t you? 
+
+Ethan:
+Well..
+
+???:
+It’s satisfaction. You were satisfied and I saw you playing worse and worse.. It was such an eyesore to me while I was watching from afar.
+
+Ethan:
+It doesn't happen often anyway.. I’m just happy
+
+???:
+What’s your name? 
+
+Ethan:
+Ethan Hayes..
+
+Vandal:
+Son of Jack Hayes, and yet you’re playing horribly.. Name’s Vandal Iscariot. And I’ll make you remember that name.
+He leans in close to Ethan’s face
+
+Vandal:
+Cause I’ll be the one who’ll crush your fucking dreams. I know we may never met. But I have the urge to be your rival that’ll crush all your dreams.. 
+
+Ethan:
+Oh yeah? Why not prove it in a 1v1 match then eh?
+
+Vandal (smirks):
+Don’t cry to your papa afterwards then.
+
+The scene cuts to those 2 in a intense 1v1 soccer match, 20 cuts of scenes, showing different times they’ve scored, blocked a goal, dribble, etc.
+But in the end, all of the sweat and tears.
+Vandal won by 6-2
+
+Vandal:
+See now? You’re pathetic.
+
+Ethan groans and grits his teeth, he was furious but trying to hold back
+
+Vandal:
+Mad? Gonna punch me? GO AHEAD! All that over a soccer match is just beyond stupidity!!
+
+That was enough, Ethan couldn’t handle anymore and punches Vandal in the face
+That mad Vandal furious, Vandal immediately fights back by kicking Ethan roughly in the leg
+
+Vandal:
+NEVER PUNCH ME AGAIN, YOU DIPSHIT!
+
+Vandal pushes Ethan down to the ground and starts punching his face continuously 
+
+Vandal:
+I’ll FUCKING MAKE YOU.. Never get the chance TO PLAY SOCCER AGAIN!
+Vandal throws a fierce, incredibly strong kick that could cripple anyone. And unfortunately that was Ethan.
+
+Ethan:
+URGHHHH!!!-
+
+Ethan cries in pain
+
+Ethan:
+IT HURTS.. I CANT MOVE MY LEG!!
+
+Vandal:
+De-fucking-served.
+
+Vandal walks off immediately, not wanting to get in any trouble.
+That only leaves Ethan left, lying on the grass field, holding his crippled leg.. Crying in pain, but not crying only because hes hurt
+Hes crying cause he can’t fufil his dreams and goals to be a pro-soccer player anymore.
+His dreams was crushed by Vandal in one singular day. 
+
+Ethan (shouts):
+VANDAL.. I SWEAR.. I’LL MAKE YOU FUCKING PAY..
+
+Ethan continues to cry in pain..
+
+SCENE CUT BACK: PRESENT
+EXT. BATTLEFIELD - NIGHT
+The battlefield goes quiet.
+
+Akio and Ethan CLASH in a furious hand-to-hand brawl, intense, brutal, almost poetic.
+Mid-fight, Akio stumbles, dropping to his knees. His breathing slows. Something inside shifts, something ancient, primal.
+ 
+A stillness within chaos.
+The Flow, when the mind sheds all distractions, locked on a single truth:
+
+Destroy Ethan.
+
+Akio rises. His eyes sharpen. The fight reignites.
+They exchange strikes like titans, each blow echoing with history, pain, and resolve.
+
+Finally, Akio lands a devastating strike, sending Ethan crashing down the road. Dust settles. Silence.
+
+Ethan (groaning internally):
+ Even flame-infused fists… still not enough.
+
+He grips a smoke grenade.
+
+Ethan (thinking):
+ Might as well use this..
+
+Smoke erupts, thick and blinding. Akio coughs, trying to locate his enemy.
+
+Ethan (taunting through the fog):
+ Can you see me now, loser?
+
+Akio:
+ Nope. But when I do..
+ You're finished.
+
+Ethan laughs in the fog
+
+Ethan:
+ That’s why I chose the mist.
+
+Ethan darts around like a phantom, landing punches unseen. Akio stumbles, absorbing hit after hit.
+But then, Akio seizes an arm mid-strike. Locks it. Pulls Ethan in, LIVER PUNCH.
+Ethan gasps, crumpling.
+Akio prepares to end it, but Ethan slips into the fog, escaping again.
+
+Ethan (from the shadows):
+ This is your end…
+
+He raises his palm. Flames flicker. Smoke turns volatile—a flammable trap
+
+Ethan (grinning):
+ Let your soul burn like the midday sun…
+ Bound fool.
+
+The mist ignites into a roaring inferno. Ethan turns his back, victory assumed.
+GUNSHOT. Ethan drops, clutching his arm.
+Through flame and chaos, Akio walks slowly, half-burned, eyes glowing with divine intensity.
+
+Akio:
+ As humanity’s hope.
+
+Akio looks up at Ethan
+
+Akio:
+ I am not done.
+
+Ethan throws a jab in desperation, Akio sidesteps, counters with precision.
+
+Ethan (roaring):
+ PISS OFF!
+
+Akio (smirking):
+ Trying to think of robbing a bank after this fight, huh?
+
+He steps back, voice low but cutting.
+
+Akio:
+ Funny how those vaults are worth more than you.
+ What kind of twisted monkey thinks he deserves that gold?
+
+Ethan (laughing):
+Funny how you try to… brighten the mood with your cruel jokes…
+
+Akio:
+ It’s the truth anyways. 
+
+Akio walks slowly to Ethan and stares at him
+
+Ethan (quietly):
+And the truth is that you lose.
+
+Ethan’s chest suddenly glows, a timer on his chest. a suicidal time bomb to his chest.
+
+Ethan:
+Looks like he activated it already..
+
+Akio shifts uncomfortably, preparing to run.
+
+Akio:
+W-WHAT THE FUCK IS THAT- WHY IS THERE A TIMER-
+
+Ethan:
+A suicide time bomb. Gifted by.. One of my comrades.. Its funny that I’m just a tool used to kill you..
+
+Akio:
+WHO??-
+
+Ethan:
+Blue Rose..
+
+Suddenly, a figure jumps in from above, landing hard, CRATER FORMS
+
+Ethan sees the figure and recognizes them immediately..
+
+Ethan (low growl):
+ You..
+
+Akio (glancing over):
+ Huh?
+
+??? (menacingly looks back at Akio):
+
+Step aside, tough boy. I’ll take him.
+
+Akio (confused):
+ What are you spiraling about now? Who are you?!
+
+Ethan (snaps):
+ Vandal.. YOU BASTARD!
+
+Vandel:
+Yes, yes. Calling for duty.
+
+Ethan charges at Vandel.
+Vandel dodges elegantly and throws a grenade at Ethan.
+Ethan dodges the explosion and shifts uncomfortably.
+
+Ethan (screaming):
+ YOU.. You.. took everything from me you sick-batshit insane fuckhead!
+
+Vandel:
+Did I?.. Aww.. poor little soft-boy still mad for me crushing the dream that you’ll NEVER achieve?? You lukewarm.. What are you gonna do? Take revenge on me?
+
+Vandal smirks
+Akio immediately bolts backward. 
+
+Ethan (cold):
+ Revenge.. Is a knife only I alone, have the rights to wield, to use. AGAINST YOU!
+
+Ethan rushes at Vandal while badly injured from the fight against Akio, he lands a desperate punch to Vandal but..
+Vandal dodges again
+
+Vandel:
+Funny how I could ruin someone’s life as much as this.. Honestly, I even thought I’ve vaulted you away for good too.
+
+Vandel laughs maniacally, but he’s not on guard.
+Ethan takes the chance, jabs and punches fly, fueled by rage and vengeance.
+Each hit lands with fury.
+Vandel stumbles back, coughing blood.
+
+Vandal:
+S-shit.. You sure got stronger than before that’s what i’ll say.. Soft-boy.. 
+
+Ethan:
+ I.. f-fuck.. My bloody hands..
+
+Ethan looks at his hands and knuckles, all bruised up from how hard he punched Vandel
+
+Vandel:
+Ran out of tricks and punches? That makes it easier to play you then Soft-boy..
+
+Ethan crumbles to the ground
+
+Ethan:
+ My.. legs.. I can’t stand up..
+
+Vandel (looks at Akio):
+Thanks for draining the energy of this bad-boy, Tough boy! Now..
+
+Vandal walks up and picks Ethan up by his hair, pulling his hair aggressively
+
+Vandel (smiles and looks at Ethan):
+Those punches hurt y’know.. Mind if I do what you like to do.. Pay back.
+
+Vandal punches Ethan once, in the stomach
+
+Ethan:
+ F-FUCK..
+
+Vandal:
+Again.. You said “Revenge is the knife only you could wield”?
+
+Vandel punches again, in the face sending him away.
+Vandal quickly rushes to Ethan on the ground, picks him up
+
+Vandel:
+I ain’t DONE with you yet! Here comes the climax..
+
+Vandal constantly beats him up and swarms him with barrage of punches
+As the beatdown goes on, images of flashback of his past fights with Vandal Isacriot.
+
+SLOW MOTION: FADING TO BLACK
+
+FLASHBACK-ENTER; VANDEL
+
+Ethan was walking down the facility of the G. Operatives, hoping BAD never happens.
+
+Ethan:
+This facility is.. Quiet as always.. 
+
+???:
+Yo! “The Disaster” of G. O!!
+
+Ethan:
+Who could…
+
+Ethan saw the face of the man, the man who nearly crippled him for life, the man who crushed his dreams.
+
+Vandel:
+Remember me?-
+
+Vandal laughs like a maniac
+
+Ethan (tenses up):
+Dipshit.. What cha want?
+
+Vandel:
+To.. y’know.. See how the kid I’ve crushed doing.. You’re doing well from what I see..
+
+Ethan realizes something
+
+Ethan (tenses up):
+FUCK OFF.. WAIT.. H-.. HOW ARE YOU HERE?! 
+
+Vandel:
+Paid.. allat of money to get here, mostly cash from banks and innocent people I’ve robbed, like your father.
+
+Ethan (tenses up):
+You brat.. First you robbed my dreams.. Now you robbed my father.
+
+Ethan enters a fighting stance
+
+Vandal laughs
+
+Vandal:
+You still wanna fight like last time.. Don’t you remember?  Good times..
+
+Ethan tenses up at the mention of the past
+
+Vandal:
+How about we make a.. Deal? I win, I get your heritage of this stupid government.. If I lose, I shall go ahead and unalive myself.
+
+Ethan was about to answer but suddenly Vandel, struck first.
+
+Vandel threw grenades right into Ethan, blasting Ethan away
+
+Vandel (smirks):
+You can die along with your dreams..
+
+Ethan (groans in pain):
+AUGHHHH!-
+
+SCENE CUT: PRESENT TIME
+
+The beatdown lasted quite for some time, till Vandel felt tired.
+
+Vandel:
+Man.. your body sure is like steel, but it seems like you’re on the brink of death! How cute of that.. 
+
+SLOW MOTION: FADING TO BLACK
+FLASHBACK ETHAN’S DEFEAT
+
+Ethan was lying on the ground, defeated and exhausted
+
+Vandal:
+I won. Dipshit.. Now hand me your ranks.
+
+Ethan:
+F-fucking hell.. I failed to take revenge again..
+
+One of the 4 Sentinels, Arata saw this and was furious, enraged and walked over to those 2.
+
+Arata:
+STOP THIS INSTANT.
+
+The two of them freezes up immediately
+
+Arata:
+Who fucking did this. This side of the facility is beyond repair!
+
+Ethan was about to answer, but
+
+Vandel:
+It was all… Done by Ethan!! He fucking picked a fight with a low-rank like me!!! He’s picking on the weak!!
+
+Ethan:
+DON’T LISTEN TO HIM-
+
+Ethan was immediately shocked by an electroshocker, left paralyzed, and sent to prison.
+
+Arata:
+You disappointed me.. Ethan.
+
+BACK TO PRESENT
+
+Suddenly, Ethan grabs Vandel’s arm
+
+Ethan:
+If I’m going down..
+
+The Timer on the bomb ticks, 1:20 seconds left.
+
+Vandel:
+The fuck..
+
+Ethan:
+You’re going down with me..
+
+Vandel quickly backs off and ran away
+
+Vandel:
+Fuck no I ain’t dying today ya bastard..
+
+Sees Ethan charging at him
+
+Vandel (mockingly):
+Rest in peace, Hayes! I’ll gladly tell your family about your fucking death!!
+
+Ethan sees Vandel pulls out a grenade, he quickly noticed it
+
+Ethan:
+OH YOU’RE GOING NO WHER-
+
+Vandal quickly blast himself with a grenade away.
+
+Ethan tried chasing after him but gets tired quickly
+
+Ethan:
+I.. I let him go.. Again.. He fled again..
+
+As if everything was over for Ethan, he pulled out something gifted from the Vaultstruct, a gift especially for him.
+
+Ethan:
+LIKE HELL I’D LET YOU GO!
+
+Ethan pulls out a button, made by the Vaultstruct, a button that if pressed, will create a large explosion at first taking form as a sphere or a domain. Engulfing Vandal and everything else that is in the range of 453 km (275 miles)
+
+Vandal:
+What the actual fuck?..
+
+Ethan stands there, like he’s paralyzed on the spot, just looking up at the skies.
+
+Akio:
+What’s he up to.. 
+
+Akio pulls out his tanto slowly
+
+Ethan:
+Consume the dust..  Your own dusts… ashes.. Fuck your government’s justice and their system.. Vandal.. 
+
+Vandal continues try to escape from the nonstop growing domain of Ethan’s device, but failing badly
+
+Vandal:
+The fuck is this?! Wait.. IS HE GONNA BLOW THIS ALL UP??
+
+Ethan:
+Burn your spirit bright as fucking day.. AND when the dawn breaks..
+
+Vandal immediately looked back at Ethan from afar and shouted
+
+Vandal:
+ETHAN, THE FUCK ARE YOU DOING YOU’RE GONNA DESTROY EVERYTHING!-
+
+Scene cuts to Akio looking from afar, clueless to what's going on.
+
+Akio:
+Eh?..
+
+Ethan:
+That means that I’ve won.
+
+Ethan pressed the button and immediately, the large sphere that was growing and engulfing everything in its path, burst with explosions, blowing everything up and erasing everything. Vandal was immediately erased and turned into ashes whilst Ethan 
+
+and Akio withstood the explosions
+But barely standing.
+
+TIMER: 0:40
+
+Akio was crouching on the ground, coughing up blood
+
+Akio (spitting blood):
+F-fuck..
+
+he turned around and looked over the surroundings, buildings destroyed, craters, everything all from that explosion.
+
+Akio sees Ethan from afar, just sitting there with a ticking bomb still on him
+
+Akio walks up behind Ethan
+
+Akio:
+Ethan?..
+
+Ethan:
+Still looking forward to fight?.. 
+
+Akio cuts and interrupts Ethan off
+
+Akio:
+You crazy?.. With that state that you’re in currently? Fat-chance that you’d win
+
+Ethan:
+Really now? Underestimating me?
+
+Akio:
+You did this to yourself anyways.. The explosion and everything.
+
+Ethan:
+Not my work.. It was someone who activated it..
+
+Akio:
+What do you mean?..
+
+Ethan:
+“Someone” strapped it on my chest and was waiting for the moment to activate the suicidal bomb.. To take you out…
+
+Ethan then stood up and immediately dashes to Akio with a quick jab to the chest
+Akio stood his guard and immediately tried to strike back at Ethan but Ethan dodges
+
+Akio:
+Dirty play..
+
+TIMER: 0:15
+
+Akio notices the timer.
+
+Akio:
+Well then.. Any last words?
+
+Ethan:
+I remain superior over you in this fight.
+
+Akio (smiles):
+Mhm.. yeah..
+
+Akio pulls out his tanto 
+
+TIMER: 0:10
+
+Akio:
+Goodbye.
+
+TIMER: 0:05
+
+Akio stabs Ethan with the tanto, emitting immense light and divine energy from the stab. 
+The clock was still ticking, Akio quickly pulled away and backed off as quickly as possible
+Ethan’s body then explodes from the time bomb that was strapped to his chest.
+Massive explosion.
+ Flames engulf the area. 
+
+Akio (gritting through pain):
+ F-fucking hell… That brat of an operative sure caused a lot of pain for that young fella.. 
+
+He limps away, smoke trailing behind
+
+Akio:
+ Rest in peace, Hayes.
+
+He looks at Ethan’s corpse from the smoke and dust, finally seeing clearly..
+
+Akio:
+Holy shit..
+
+Ethan was now. Dead from his own suicide bomb. Body parts, limbs, torn apart or blown away, crumble to dust. Only his head is the only part of his body that remains
+
+Ethan has died, with him never getting the chance to fufil his satisfaction, his dream. Left undone..
+
+EXT. CRATE: NIGHT
+
+Suddenly, from the wreckage, Welt steps through a shimmering rift.
+Welt (calmly):
+ And there goes the first victim..
+
+He kneels, trying to restore Ethan’s wounds. Nothing responds.
+
+Welt:
+ Get up. You're not dead... please.. 
+
+Aegis (half-laughing):
+Oi! Blue-brat!
+ What’re you doing, “old friend”?
+ Mind stopping the interference before I make your life even more hell?
+
+Welt (panic):
+ A-AEGIS?
+
+He opens a glowing portal. And escapes immediately, leaving Ethan’s corpse there.
+
+Aegis:
+Coward.. I’ll make sure you won’t escape next time..
+CHAPTER 1 CONCLUDES.
+`
+  },
+
+  3: {
+    t: "Chapter 2 — The Pure Ruby",
+    c: `TOKUNAWA — 8:12 PM PM | August 19th, 2048
+3 DAYS AFTER THE FIRST MISSION
+
+INT. HOSPITAL ROOM – NIGHT
+
+Akio sits on a hospital bed, staring at his slowly healing injuries.
+
+Akio (sighs, inspecting the wounds):
+When will these get better, man..
+
+The door suddenly opens. A figure walks in.
+
+Akio turns sharply, startled.
+
+Akio:
+W-who- oh… It’s you. Iris.
+
+Iris:
+Just here to check up on your wounds. Aegis kept nagging me about you.
+You know how it is, right?
+
+Iris walks up to him, cleaning the wounds, doing medic stuff.
+
+Akio:
+I get that… Aegis sure likes to rush people.
+Tempt people. Pressure people, even.
+
+Iris:
+It is what it is anyway.
+If it pays, it pays well.
+
+Iris stands up. Akio looks back down at his wounds, then at her.
+
+Akio:
+So… could I go now?
+It’s been three days already, y’know.
+
+Iris:
+Your condition is not fit for fighting.
+Please stop being stubborn.
+You’ve been asking that for three days already.
+
+Akio:
+I don’t give a fucking damn..
+
+Iris:
+If you go now and do your mission..
+and you fail..
+we are both getting punished.
+It’s up to you now.
+
+Akio:
+That makes no fucking sense.
+HOW are you getting punished too???
+
+Iris:
+My deal— or “mission”— is to be the doctor of this place.
+To check and heal every injured Gracefilled employee
+and ensure perfect condition.
+
+If I ever mess up once…
+I’ll face the consequences myself.
+
+Akio (sarcastic):
+Great…
+Now not only humanity’s fate is on my hands,
+yours too. Fantastic.
+
+Iris:
+So please.
+
+She looks away, checking Akio’s vitals on the monitor.
+
+Iris:
+Don’t be stubborn.
+Just walk… away…
+
+She turns back.
+
+Akio is gone.
+
+Iris:
+YOU GOTTA BE KIDDING—
+COME BACK HERE RIGHT NOW, AKIO!-
+
+Too late. He’s already gone.
+
+INT. AEGIS’S OFFICE: NIGHT
+
+TOKUNAWA — 8:24 PM, August 19th, 2048
+
+Aegis smiles as Akio enters.
+
+Aegis:
+Welcome back, Akio.
+Please, have a seat!
+
+Akio hesitantly sits across from her desk.
+
+Aegis:
+Surprised you healed up in not even five days
+and decided to continue already…
+Odd.
+
+Akio:
+I just want to get this over with.
+
+Aegis:
+You sure you can handle the next one
+in this imperfect condition?
+
+Akio:
+I…
+
+He hesitates… then answers anyway.
+
+Akio:
+Yeah.
+I’m confident I can do this.
+
+Aegis’s smile widens.
+
+Aegis:
+Amazing answer!! Alright, since we’re running low on healing supplies
+and need better ways to heal…
+So!!
+Your next target will be..
+
+The projector turns on behind her.
+
+A single character appears.
+
+Aegis:
+Achi Volkoff.
+
+Just the name sends chills through Akio.
+
+Akio:
+You’re fucking kidding…
+Volkoff???
+
+Aegis:
+That’s why I kept asking
+if you think you can do this in that condition.
+
+Akio:
+Could’ve told me WHAT my next target was first!
+
+Aegis:
+Not my fault.
+You were blinded by your own greed
+and didn’t care about your health.
+
+Akio:
+Shut the fuck up.
+Just explain more.
+Where is Achi Volkoff?
+
+Aegis:
+Alright, alright…
+
+The projector shows a hidden bunker.
+
+Aegis:
+She’s residing in a secret R. Corp hideout.
+You know what R. Corp is… right?
+
+Akio:
+Not much.
+Just who the Volkoffs are.
+
+Aegis:
+Rosefall Corporation.
+
+They recruit and train elite assassins,
+create regeneration serums,
+and their signature is this.
+
+The screen shows agents with roses embedded into their bodies.
+
+Aegis:
+These roses.
+Any idea how powerful they are?
+
+Akio:
+Not really…
+
+Aegis:
+They unlock full potential.
+The best version of oneself.
+
+Akio stares, intrigued.
+
+Akio:
+Then how do you know this?
+
+Aegis:
+Secret.
+I used to have one.. not red, but multicolored. Especially blue.
+
+Akio:
+Used to..?
+
+Aegis:
+AND THAT!! is your mission!
+
+Infiltrate the bunker.
+Steal all the serums Achi’s been making!
+
+She leans in, whispering.
+
+Aegis (whispers):
+And if you spot any roses…
+swoop some for us.
+
+Akio:
+So… no fighting?
+
+Aegis:
+Only if you want attention.
+Be stealthy.
+R. Corp isn’t something you wanna mess with.
+
+Akio:
+Fair enough.
+
+Aegis:
+Serums first.
+Roses are optional.
+
+Akio nods.
+
+Akio:
+Got it.
+
+Aegis:
+Oh! and this.
+
+She snaps her fingers.
+
+Akio’s body glows bright yellow, then fades.
+
+Akio:
+What the fuck was that?
+
+Aegis:
+“Miracle Fist.”
+You’ll need it.
+
+She smiles.
+
+Aegis:
+Four hours.
+I’ll teleport you back when time’s up,
+with serums in hand. Capiche?
+
+Akio (sighs):
+Alright, alright.
+This’ll be easy.
+
+Aegis snaps her fingers.
+
+COUNTRY: GERMANIA
+
+8:38 PM — August 19th, 2048
+
+INT. R. CORP SECRET HIDEOUT: NIGHT
+
+A haunted forest. Thick fog coils like ghostly serpents.
+
+Akio materializes, breath visible.
+
+Akio (inspecting the entrance):
+This is the battlefield…
+Damn. This place gives me chills.
+
+A distant crow croaks.
+
+Akio (tense):
+That sound’s never good.
+Still… no backing down.
+
+He moves deeper.
+
+Akio (whispering):
+I just wanna go home…
+
+Light flickers ahead. Guards.
+
+Akio (whispering):
+That’s it… That must be it.
+
+Agent 1 (shouting):
+WHO WAS THAT!?
+
+Agent 2:
+Show yourself if you don’t wanna get tortured!!
+
+Akio ducks lower.
+
+Akio (whispering):
+Sneaky… sneakier…
+
+Agent 1:
+Should we check that tree?
+
+Agent 2:
+You do it.
+
+The agent approaches.
+
+Agent 1:
+Who… are you…
+
+Akio:
+I-I come in peace!
+
+Agent 2:
+WAIT.. THAT UNIFORM!
+A GRACEFILLED EMPLOYEE!!
+
+Akio’s patience snaps. He draws his revolver. And 
+
+Akio:
+Pow.
+
+The guards rush him. But. one bullet flies into the agent’s head
+
+Agent 2:
+AURGHHHH!!-
+
+Another agent was coming at Akio at a quick speed
+Akio spins, dodges, elbows one in the throat.  
+Flash pellet explodes, BOOM. 
+
+Agent 1:
+AHHHHHHHHHHHHHHHHH-
+
+He charges, fists glowing with Miracle Fist.
+
+Akio:
+Five.. no..
+
+Akio counts the other guards that are coming at him
+
+Akio (panting):
+Six.. I might as well need to thin the herd.
+
+He dismantles them one by one, brutal efficiency.  
+There was one agent left, pleading and crawling on the ground
+
+Agent 4:
+H-HELLPPPP!! CALL BACKUP! S
+
+Akio, without hesitation, crushes the skull of that agent with a cruel stomp.
+
+Akio:
+Humble yourself..
+
+Akio quickly runs to the door and looks at the big wide gate infront of him.
+
+Akio:
+How would I even open this..
+
+Akio tries to open the door with all his might but fails.
+
+Akio:
+Hm..
+
+Akio steps back and goes into a stance, charging some.. Kind of energy.
+Glowing yellow energized fists.
+Finally, he punches down the door, 
+
+Akio:
+Woah.. that was sick honestly. 
+
+Akio starts descending into the underground hideout.
+
+Inside... Cold steel walls. Flickering monitors. The underground lab reeked of chemicals and death.
+
+Akio crept through the corridors. Ahead, two guards chatted outside a reinforced door.
+
+Agent 7:
+You heard what she did to the last guy they sent in Achi’s room?
+
+Agent 6:
+Don’t know.. I just want to make it out alive..
+
+Akio walks in with loud steps. 
+
+Akio:
+Sounds like I’m just in time for dinner..
+
+Agent 6:
+INTRUDER!!
+
+But in an instant before they could do anything, Akio shot two clean shots right at both of their heads, killing them in an instant.
+
+Akio:
+Looks like this place has no alarm.. Probably because this place is quite cramped and small.. That’s pretty good.
+Akio walks up to the door to the room where his target resides.
+
+Akio (sigh):
+Here.. goes nothing.
+
+He kicked the door open.
+
+INT. ACHI’S EXPERIMENTING ROOM
+8:58 PM August 19th, 2048. 
+
+Inside: vials, surgical tools, serums everywhere, and standing at the center, Achi Volkoff.
+
+Akio:
+So you really were here.. Achi Volkoff.
+
+Achi (turning slowly):
+Hm? A gracefilled employee? Are you here to take my head? Or another one sent to die.
+
+Akio (smirks):
+Who said I was gonna die
+
+Achi (sigh):
+They all say that.. Right until I injected them with the worst serum possible. 
+
+She flicks her wrist, surgical knife flying.  
+
+Akio dives, rolls, fires. But she just vanishes behind a pillar.
+
+Akio (groaning):
+Great.. This place has so many pillars where she can just use as a distraction..
+
+Achi (voice echoing):
+Do you know what I love about this place? No one.. And I mean no one.
+
+Achi pulls out her sword, “Innocent Color” a sword decorated with multiple roses strap onto the sword’s handle
+
+Achi (voice echoing):
+No one could hear you scream, nor would come looking for you.. A perfect surgery.
+
+Achi starts walking in circles around Akio, making distance
+Akio is in a stance
+
+Akio:
+I ain’t here to scream like a little girl.. I’m just here to shut you down and take the damn serums.
+
+Achi stops on her foot
+
+Achi (sarcasm):
+OH? Oh really? Go ahead then! Take the serums! I don’t care! 
+
+Akio takes the chance and runs to the table filled with Serums and healing supplies.. But he didn’t know it was a trap.
+Achi rushes at Akio in a very swift speed and does a slash aiming for Akio’s throat.
+Akio notices and dodges instantly, and steps back quickly
+
+Achi (sarcasm):
+You gullible idiot...
+
+Achi starts walking towards Akio slowly
+
+Achi:
+Let’s start with amputating your limbs.
+
+Akio didn't hesitate and fired three rapid shots at Achi
+Achi spins her sword and slices all the bullets at ease
+
+Achi:
+Get more creative.. Is bullets all you got?
+
+Akio:
+Creative you say?..
+Akio aims his revolver at a random part of the wall and.. POW
+The bullet that was shot kept bouncing around the room
+
+Achi:
+Where are you aiming?-
+
+Before she could finish, a bullet, RICOCHET, grazed Achi’s arm.
+
+Akio (smirks):
+Creative enough?
+
+Achi:
+Tch.
+
+Achi puts her sword away and pulls out a.. Crossbow?
+
+Achi slowly pulls out arrows.. Out of her bag
+
+Achi:
+If this is how you really wanna play.. 
+
+Achi loaded her crossbow with the arrows and..
+
+Achi:
+Die.
+
+Achi shoots out one simple arrow, shot straight at Akio’s arm
+
+Akio:
+AurGH!-
+
+Akio coughs out blood, gets on his knee, with him holding his shot arm
+Achi stares down at Akio
+
+Achi:
+If you’re already gonna cry with that one arrow, you should just stab yourself in the heart and pull it out, and digest it.
+
+Akio (looks up at Achi):
+Y-you..
+
+Achi:
+Oh, and by the way. It’s poison arrow, it’s only a matter of time till your body dies out of poison.
+
+Achi shoots another poison arrow, aiming for Akio’s forehead, but suddenly on instinct
+Akio’s hands shine bright gold. He raises his hands to block the arrow 
+
+Achi:
+Eh?
+
+Akio (internal monologue):
+So that’s how I use this..
+
+Akio looks at his hands. He charges again
+
+Akio (internal monologue):
+Is this what Aegis calls it.. Miracle Fist.
+
+Akio gets up on his legs and pulls out his tanto from his pocket
+
+Akio:
+I wonder.. What if I..
+
+Akio coats his tanto with Miracle Fist, his tanto glowing bright gold
+
+Akio:
+Neat.
+
+The glow suddenly disappears, disappointing Akio
+
+Akio (sigh):
+Looks like it's got limits, huh.. Guess I’ll use that later..
+
+Akio goes back to fighting, he rushes at Achi and throws a punch at Achi’s face, knocking her away slightly
+
+Akio:
+Not done yet.. ONE MORE PUNCH RIGHT IN YOUR FACE!
+
+Akio throws another punch but..
+Achi catches his arm mid-strike, fires another poisoned bolt into his gut, then kicks him hard, sending him flying to a desk filled with serums
+
+Akio (gritting through pain):
+F-fuck.. The poison is just killing me.. 
+
+Camera zooms into his bloodstream, cells surge with rage and determination.
+
+Akio (rising):
+NOT YET.
+
+Akio raises his revolver again.
+
+Achi (laughing):
+ That rusty thing again?
+ Lamest hitman I’ve ever seen.
+
+Akio fires, ricocheting again, a bullet off a nearby wall, WHAM, it hits Achi’s back.
+
+Achi (stunned):
+ Playing dirty now?
+
+She unleashes a hurricane of arrows, so fast they blur, slicing air with deadly precision.
+
+Akio (dodging wildly):
+ What the-!
+
+He dives behind a random desk nearby, barely surviving. 
+The crossbow finally clicks, out of arrows.
+ Achi tosses it aside. And picks up Innocent Color again
+
+Achi (taunting):
+ No hiding now.
+ Come out, grandpa.
+
+Akio’s skin crawls. He leaps out from cover.
+
+Achi (smirking):
+ Perfect…
+
+The chase continues
+
+ Achi lunges at Akio, sword gripped tight, her intent lethal.
+Inside Akio's bloodstream, red cells surge like a war drum. Reflexes awaken.
+ His body reacts before thought: Dodge.
+Akio evades the blade, whips out his revolver, fires. Miss.
+ Achi spins, dodging effortlessly. A brutal rhythm begins: blow for blow, dodge for dodge.
+Until.
+ Achi lands a clean strike, slashing straight at Akio’s abdomen
+
+Akio (groaning):
+ Hell...
+
+Achi (breathing steady):
+ Allow me to end this suffering now.
+
+But Akio, wounded and gasping, lifts his revolver and fires again, direct hit to Achi’s bandaged arm.
+
+Achi:
+AUGH! You little rat...
+
+She steadies and gets up slowly, using the sword to help her carry her up.
+
+Akio (holstering revolver):
+ Hell…
+
+He draws his tanto. The blade whispers from its sheath. He charges.
+Steel meets steel. Sparks fly. 
+Akio ducks low, spins, aiming for her leg.  
+Achi sweeps wide, forcing him to dodge. His blade slices through a monitor, sparks raining down.
+
+Achi (velvet voice):
+Your blood will be perfect for a color used in the palette.
+
+Akio (groaning):
+You talk too much!
+
+They clash again. Akio lands a punch square to her jaw. She stumbles, then fires poison-tipped arrows from a hidden crossbow.  
+Two graze his shoulder. One embeds deep.
+
+Akio (hissing):
+ F-fuck… Not good…
+Another arrow flies.  
+His body pulses with golden light. MIRACLE FIST. Fists ignite in flame. Electricity crackles.  
+He punches the arrow mid-air, shattering it.
+
+Akio (muttering):
+Perfect timing..
+
+Achi tilts her head, amused.
+
+Achi:
+My… I forgot how gifted you are, Gracefilled.
+
+Akio dashes forward, fists blazing. Shockwaves rattle the lab.  
+Achi parries with her rose sword, petals scattering.
+
+Achi:
+You think fists charged with some witchcraft energy can beat me?
+
+Akio:
+Wanna fucking find out then!
+
+Close quarters. Blade and fists collide. Fire and lightning dance.  
+Akio shifts into a fake stance, baiting her. She lunges. He dodges.
+
+Akio (shouting):
+This is my..
+She slashes. He sidesteps.
+
+Akio (shouting):
+MIRACLE!
+
+He charges, fists glowing like divine fire. Punch after punch lands.  
+Final blow <“RISING SUN!” > strikes Achi.  
+
+Achi flies into a monitor, impact glowing like a cross.
+Akio panting, holding his hands, dusts and smoke everywhere from the impact
+
+Akio (whispering):
+We didn’t have to fight all that much.. If you could’ve given me the supplies..
+
+Achi coughs blood, smirking.
+
+Achi:
+ Your naming sense is garbage, old man.
+
+She gets up.. And suddenly vanishes.  
+
+Akio (startled):
+The fuck did you go..
+
+STAB. Akio gasps. Her blade buried in his side, 
+
+Achi:
+Thanks for the blood charity, OLD MAN!
+
+Pulls out roughly and kicks Akio, sending him flying to a pillar
+Achi stabs her sword down on the ground
+
+Achi:
+I didn’t want to resort to this. But..
+
+Her eyes glowed crimson. The air thickened. Her body shimmered with a red glowing aura. The rose sword reshaped itself, longer, sharper, alive
+
+Akio (groaning):
+What are you doing now..
+
+Achi grips the sword handle tight, red chains popping up all over her body
+This is.
+
+Soul Bond Interdependence
+the scene transits into an old, savage facility, a company of some sorts.
+11:12 PM, May 11th, 20??
+
+Sounds of shooting, groaning, screaming rambling all over the place.
+Achi zoning out, completely out of focus from the battlefield
+
+#@$* corp employee 1:
+Achi! You damned healer! Heal me quickly before it gets worse!
+
+#@$* corp employee 2:
+We have to kill that damn monster! He doesn’t seem to care no matter how we shoot him!
+
+Achi (thinking, tears coming down):
+Shut up! I didn’t want to to be involved in any of this  in the first place!
+
+In a blink of an eye, those employees were killed mercilessly, a sense of dread hit Achi intensely.
+
+#@$* corp employee:
+(screaming)
+
+Achi, stunned, opened her eyes slowly, blood stains everywhere, and then she met a horrifying, mortifying gaze.
+A gaze that can kill all hope in a second. She thought that her faithful life would finally come to an end.
+
+???:
+Why…do you pick up your weapon..?
+
+Achi turns her face away from the man
+
+Axel (soaked in blood):
+You can see me, you can hate me, you can ENGRAVE me into your memories. But I… don’t intend to kill someone who still has so much more to live for.
+
+Achi (crying):
+I don’t care! Just kill me.. Put an end to this mess!
+
+Axel (turning his back):
+You can go now, leave this damned place, live your life. Start over.
+
+Achi suddenly clutched to the man’s blood soaked hand tightly.
+
+Axel:
+Huh??
+
+Achi:
+Start over… with you.
+
+The scene shifts back into the present.
+
+9:24 PM August 19th, 2048. 
+
+Achi:
+Sadly, he’s not here.. If he was, the output of this ability would advance further..
+
+Akio (groaning):
+Who????..
+
+Achi:
+Axel.. but it doesn’t matter. I’ve bonded my soul with him, and I’m not afraid to fight when his soul is on my side.
+
+Achi enters a stance, pointing her sword at Akio
+Achi starts manifesting a zone-blast, feathers floating and flying all around over her in circles
+Akio staggered, clutching his wound, eyes locked on the monster she had become.
+
+Akio (spits blood):
+Great..
+
+The room blasted with a powerful force, Achi grew out wings behind her.
+
+Achi:
+Your blood will make good use for making serums..
+
+The red chains erupt outward, dozens of them slamming into the ground, walls, and pillars. They weave a cage around Akio, tightening like a living labyrinth.
+
+Akio quickly coated himself with Miracle Fist
+Akio (shouting, fists glowing):
+NOT SO FUCKING FAST
+
+He punches through two chains, fire and lightning burning them apart. But three more lash around his arm, dragging him back.
+
+Achi:
+Such bold moves.. Thinking a few punches can just break them easily.
+
+She flicks her wrist, and the chains whip forward, striking like serpents. One coils around Akio’s revolver, yanking it from his hand. Another slams into his chest, pinning him against the cracked pillar.
+
+Akio (gritting teeth, aura flaring):
+LET ME.. OFF!
+
+He ignites his fists, burning through the bindings, but Achi’s chains regenerate instantly, sprouting thorns that dig into his skin.
+
+Achi (voice echoing, crimson eyes blazing):
+You cannot break what is already bound
+
+She hurls her sword forward, Innocent Color wrapped in chains, the weapon spinning like a bladed flail. Akio ducks, but the chains snap back, striking him from behind.
+
+Akio (gritting teeth, aura flaring):
+UARGH- That FUCKING hurts!
+
+Akio coats his fists with Miracle Fist again
+He swings, fist cloaked in bright yellow-gold energy, shattering a cluster of chains. The explosion burns petals off Innocent Color, but Achi simply raises her hand, new chains burst from the ground, spearing upward, forcing Akio to leap aside.
+
+Achi (laughing, chains spiraling around her):  
+Run all you want. My chains reach everywhere anyways! Its futile.
+
+She slams her foot down, chains erupting beneath Akio, wrapping around his legs and dragging him into the air. She whips him across the battlefield, smashing him into walls, then slams him down hard enough to crack the floor.
+Akio just stays there.. leaning against the wall, head bleeding out like crazy.
+
+Akio (groaning, but smiling faintly):  
+Miracles… don’t break. But.. they endure the pain either way..
+
+He tries to relight his fists but fails to so
+Achi walks up to him slowly and takes a look at him. Staring him down for quite some time.
+Till..
+
+Achi (coldly):  
+Then endure this.
+
+She aims for Akio's bowing head and.. slash.
+Akio instinctively raises his left hand casually, suddenly his left hand was coated by Miracle Fist. Allowing him to endure that cut.
+
+Achi (coldly):  
+You’re so annoying..
+
+Kicks straight at Akio's face but Akio quickly dodges and gets back on stance.
+Akio rushes at Achi, and throws a brutal punch to the liver.
+
+Achi (coldly):  
+A-Asshole…
+
+Akio starts doing series of punches coated with Miracle Fist, applying more force and damage to each punches
+The beatdown kept going on and on. But the light of Miracle Fist slowly dies out. Getting weaker.
+Thats when Akio stumbled back, his knuckles bleeding from how hard he was punching
+
+Akio:  
+Bloody.. hell..
+
+A chain suddenly strapped onto Akio's waist
+
+Akio:  
+THE HELL-
+
+Achi YANKED the chain and pulled Akio towards and stabbed him with Innocent Color.
+
+Achi:  
+A payback..
+
+Achi furiously plucks the sword out of Akio, knocking him away
+Akio, coughing out even more blood, stepping back
+
+Akio:
+I probably.. should use my tanto for once.. why did I even use fists against swords..
+
+Achi:
+Youre just dumb. But ill admit, I admired that strength.
+
+Achi spits out blood as well. Both Akio and Achi on their last breath..
+
+Akio:
+Why won't you just die now..
+
+Akio walking in circles around Achi
+
+Achi: 
+Let the clash determine it then.
+Akio rushes in.
+
+The final clash has begun.
+Akio throws a punch, Achi dodges and uses the chains to strap onto the fist, pulling Akio in for a slash
+Akio coats his other hand with Miracle Fist and grabs the swords edge from slashing him
+Achi does a kick but Akio lifts his leg up to block 
+Akio pulls out his tanto and tries to stab her heart, Achi parries it, sparks flew.
+Akio kept trying to thrust and stab forward to Achi, aiming to kill her.
+Achi parries again and again.
+Akio starts doing barrage of stabs with the tanto
+Achi answers back with barrage of slashes with Innocent Color
+It was the clash that relies on the energy of both sides, whoever's energy is depleted first. Is the lower.
+And unfortunately, that person. Is Achi.
+Akio saw this and took his opportunity, he coats himself with Miracle Fist
+
+Akio:
+Catch these hands!
+
+He uppercuts Achi, sending her flying away
+Akio immediately without a break, runs to where she was gonna fall and..
+
+His fists glowing.. unusual colors, red and black sparks.
+
+Akio:
+SCARLET STRIKE.
+
+Akio lands a devastating powerful punch to Achi, paralyzing and knocking out Achi. The punch was so powerful, it left a huge crater under Akio.
+Achi is now leaning against a wall, unconscious. Red Chains disappearing.
+Akio looks down on her
+
+Akio:
+Is she alive?..
+
+Achi doesn't move.
+
+Akio:
+Might as well just finish her off right now.. Before anything happens.
+
+Akio aims a revolver straight at Achi’s head
+
+Akio:
+So long. 
+
+Before Akio could even pull the trigger. A hand rested on Akio’s shoulder.
+
+???:
+Yo, what cha think you’re doing
+
+Akio:
+W-who the FUCK are you???-
+
+Before he could process what was happening, an arm pierced right into his abdomen.The power of that singular strike was enormous, so much that it was staggering. That punch was more powerful than any blades nor arrows..
+Akio grasps for air, coughing out blood endlessly.
+The tall man drops him down like an object, and heads to Achi. 
+
+He puts his palm on her stomach, red glowing aura emits from his hand.
+Achi seems eased up, free from the pain.
+
+Akio:
+You don’t have the fucking right…TO TAKE AWAY MY FREEDOM!
+Akio uses everything he has, striking with his tanto, fanning his revolver, using everything he has left to try to hurt the tall man.
+But he doesn’t seem to care, he keeps curing Achi’s injuries like it doesn’t bother him.
+
+Akio, exhausted, stops his rampage.
+After a while, the man turns to Akio, looks him in the eyes.
+Akio saw the tremendous gaze that startled him. Even that unbroken will of his starts shaking.
+Akio breathes heavily, sweating, having a panic attack.
+Akio falls down upon his injuries and the overwhelming stress.
+
+Axel:
+Freedom? Will to live? Those you killed would say the same. You are but dust on these gears.
+
+Axel lifts his foot, getting ready to finish Akio off.
+
+KSHHSS!!
+
+Akio’s head is crushed, blood spills everywhere, lying there is a headless, unrecognizable body of a greedy rat trying to survive each day by biting the curb.
+
+Scene transitions to.. A bright white room, with nothing around his surroundings, like it’s.. Some bright void.
+
+Akio slowly wakes up, and sits up and blinks his eyes repeatedly 
+
+Akio:
+W-where.. Am I?.. 
+
+Akio slowly stands up
+
+Akio:
+Guess I’m.. pretty much dead, huh? Great.. 
+
+???:
+You are an idiot.
+
+That single sentence made Akio jump.
+
+Akio (startled):
+WHO SAID THAT??
+
+Thorn:
+Death is not an excuse for you to give up that easily, son.
+
+Akio:
+Father?.. How did you get here.. Where am I??
+
+Thorn:
+This is the place between Inner World, Soul Realm, however you wanna call it. It works just like a mental space where I can reside inside your body.
+
+Akio:
+So this was where you’ve been.. All these years, just inside my body? Are you just using your own son like me as your 
+VESSEL?
+
+Thorn:
+Yes, what other answer could I give? Ever since that mark on your nose was there, that’s when I have been living inside your 
+body.
+
+Akio (sighs in frustration):
+This is so fucked up..
+
+Thorn:
+And you lost to that.. Axel.. whoever that is, correct? 
+
+Akio:
+Yeah?
+
+Thorn:
+And you died.
+
+Akio:
+Can’t blame me.. His fists weren’t just pillow fists-
+
+Thorn interrupted and pointed a finger at Akio
+
+Thorn:
+Let’s negotiate.
+
+Akio (tilts his head slightly in confusion) :
+Huh?
+
+Thorn:
+I’ll revive your body, but in return, you’ll allow me to take over your body at any time you want.
+
+Akio (widened eyes) :
+Y-you’re crazy.. At any time??? 
+
+Thorn:
+Don’t worry, I’ll only take over for a limited amount of time.
+
+Akio (sighs in relief) :
+I guess that makes me less worried..
+
+Thorn:
+What do you say.. Son, want to take this on?
+
+Akio freezes and hesitates for a moment
+
+Akio (sighs in relief) :
+Alright.. Fine.
+
+Thorn:
+Good choice.
+
+Scene immediately transitions back to Akio in the main realm
+
+INT. AEGIS’S OFFICE: NIGHT 
+TOKUNAWA, 9:30 AM, August 19th, 2048. 
+
+Akio wakes up and sits up immediately, panting
+
+Akio (panting) :
+Huff.. huff.. The fuck.. No way that worked..
+Akio looked at his hands and body, all of his wounds from his earlier fight with Achi and Axel.. are all gone?
+
+Akio (surprised) :
+How’s that possible.. He didn’t say that he would recover all of my wounds.. 
+
+Akio smiles and continued to look at his hands
+
+Akio (surprised) :
+Thank you.. Father..
+
+Suddenly.
+Aegis clears her throat loudly
+
+Aegis:
+Done dreaming yet? Loser.
+
+Akio (startled) :
+A-AEGIS??-
+
+Aegis:
+Don’t even say my name; you couldn’t even do such simple tasks as stealing.
+
+Akio:
+How did I get here first..
+
+Aegis:
+I teleported you here cause time’s already up. You’ve been sleeping without a head for a while till you suddenly gain it back. What a miracle.
+
+Aegis opens the projector screen, shining behind her, a camera watching over Dameon in his room, doing his things.
+
+Akio:
+W-what.. Are you doing..
+
+Akio gets up slowly
+
+Aegis:
+You could’ve listened to my fucking orders and stayed quiet and taken the serums, WITHOUT causing trouble. Now you just made the R. Corp want to kill me even more.
+
+Akio (shouts):
+WELL, THE GUARDS BLEW MY COVER! I HAD NO OPTIONS LEFT BUT TO-
+
+Aegis:
+Silence. I’ve heard enough.
+
+Akio (shouts):
+AXEL WAS THERE TOO, YOU DON’T UNDERSTAND!
+
+Aegis:
+I SAID SILENCE
+
+Akio (shouts):
+YOU’RE THINKING WITHOUT ANY FUCKING LOGIC! I’M NOT THE STRONGEST WHERE I CAN GO HEAD-ON AGAINST THE FOUNDER OF R. CORP! I WAS CLOSE BUT HE JUST HAD TO SHOW UP! AND I-
+
+Aegis got tired and didn’t hesitate. Aegis snapped and Dameon, on the projector screen. Killed.
+Dameon’s head was decapitated, clean cut.
+This left Akio broken.
+
+Akio (screams):
+DAMEON! DAMEON!!
+
+Aegis:
+This is what fucking happens when you don’t stay quiet. I was hesitating on killing him, but your aggression and especially, greed. Is what led to your son’s death.
+
+Akio (screams):
+YOU FUCKING BASTARD! THAT’S MY SON! 
+
+Akio immediately gets on his ground and rushes at Aegis, throwing a miracle fist coated punch at Aegis.
+
+Aegis:
+Away.
+
+Aegis points 2 fingers at Akio and blasted a powerful, immense force of wind, sends Akio FLYING out of the room, making 
+
+Akio’s body hit roughly on a wall.
+Aegis walks to the door, looks at Akio’s unconscious body.
+Aegis pulls out her phone and calls Iris
+
+Aegis:
+Iris, bring Akio to the medical room and treat him a bit, I’ve overdone quite a bit.
+
+Iris (through the phone):
+What?.. What happened?!
+
+Aegis:
+None of your fucking business.
+
+Aegis hangs up on the call and shuts the door to her office.
+The camera pans in on Akio, lying against the wall, memories of him and Dameon playing in his head
+
+Akio (whispering):
+Dameon.. Dameon..
+
+Akio sits down properly and hugs his knees, crying out his son’s name
+
+Akio (whispering):
+I’m so sorry, son.. I’m so fucking sorry for bringing you into this bullshit..
+
+Akio continues to cry quietly, taking his time coping with the loss of his son.
+He’s here, doing this, all these risks. Just to provide for his son, and now.. He has lost his main purpose.
+
+Scene cuts to a classroom. A student sits quietly. Looking out in the window.
+CHAPTER ENDS`
+  },
+  
+  4: {
+    t: "Chapter 3 — Keep The Balance",
+    c: "TBD"
+  },
+  
+  5: {
+    t: "Chapter 4 — Future's Error",
+    c: `COUNTRY: TOKUNAWA, 11:23 AM August 26th, 2048. 
+
+INT. AEGIS’ OFFICE - MORNING
+4 DAYS AFTER THE THIRD MISSION
+Scene opens in Aegis’ office, sitting peacefully while playing with the paper of the files of targets
+
+Aegis (yawn):
+I’m so bored…
+
+The door suddenly opens, and Akio steps in slowly in the office
+
+Aegis (smiles):
+Welcome back, my puppet.
+
+Akio (flatly):
+ Don’t start.
+
+Aegis:
+Jeez.. I was just trying to lighten up the mood!
+
+Akio:
+Not. now.
+
+Aegis (sighs):
+What has gotten into you.. Anyways, I figured you’re here for your next mission?
+
+Akio:
+The fuck do you think I’m here for?
+
+Aegis:
+You sure got more aggressive than ever.. That’s good.
+
+The projector screen activates, shining behind Aegis
+The screen shows:
+
+HANS LIBERTRES
+
+Aegis:
+This guy!
+
+Akio:
+Isn’t that an ordinary millionaire that owns a company?..
+
+Aegis:
+This guy is NOT ordinary. I’ll give you that. He owns a company named.. “J. Corp”
+
+The projector screen changes to photos taken of the J. Corp
+
+Aegis:
+And this company is where he resides.. In Englash.
+
+Akio:
+Englash.. That’s pretty far. What do I do in this mission”
+
+Aegis (excited):
+Well, you see… this guy, Hans, not only owns a multi-millionaire company, he.. INVENTS TECHNOLOGIES!! Some of the coolest, too! LIKE.. THE CYBERNATIC ARMS, PLASMA-ENERGIZED FIREARMS, SO MANY OTHER COOL STUF-
+
+Akio interrupts Aegis
+
+Akio:
+Is that why I see an exoskeleton on him?
+
+Aegis (excited):
+YES YES YES!
+
+Akio (flatly):
+Ah. cool.
+
+Aegis (disappointed, whimpers playfully):
+You’re no fun.. This is some of the coolest things and you’re not even excited one bit..
+
+Akio (flatly):
+Those things just don’t interest me..
+
+Aegis:
+Welp, that aside.. I want you to take that exoskeleton of his.
+
+Akio:
+Isn’t that.. Hard? How do I even steal that exoskeleton without having to fight him?
+
+Aegis:
+Well, you might have to stir a bit of chaos for this one, sorry to say.
+
+Akio (sarcastic):
+Great.
+
+Aegis:
+I’m sure you’ll do great on this one! With my special gifts, too, Miracle Fist and that Mace I’ve given you.
+
+Akio runs his hands in his pockets, pulling out the mace
+
+Akio:
+This right?.. What could the mace even do?..
+
+Aegis:
+Blood-Related stuff. You’ll see for yourself the deadly power.
+
+Akio:
+Again leaving me on a cliff-hanger..
+
+Akio slides the chair and gets up
+
+Aegis:
+Ready to go already?
+
+Akio (flatly):
+Yes.
+
+Aegis:
+Eager eh.. Alright alright..
+
+Aegis snaps her finger in an instant, teleporting Akio to..
+
+COUNTRY: ENGLASH, 11:37 AM August 26th, 2048. 
+INT. J. CORP FACILITY – MORNING
+
+Akio:
+S-shit?.. This place..
+
+Akio looks up at the big facility, admiring the decorations and design of everything
+
+Akio:
+Okay.. this is actually fucking cool.
+
+Akio walks through the entrance gate of the facility
+Akio spots a security scanner right at the entrance, but Akio hasn’t step through and scanned yet.
+
+Akio:
+There’s legit no one here.. Maybe.. It wouldn’t hurt if I.
+
+Akio does a parkour jump over the scanner
+Akio looks left and right, and still sees no one
+
+Akio:
+No one saw that.. Neat. Weird that this facility is so quiet.. Or maybe..
+Akio saw corridors of countless doors, each door leading into rooms of filled with employees, each room serving each purpose of CREATING, something. Guns, Vehicles, Bio-genetics, etc.
+Akio curiously, peaked through one of the opened door, one of the employee spots Akio from afar
+
+Employee 1:
+WHO’S THAT??
+
+Akio immediately freezes time and sprints away as fast as possible, time frozen for 5 seconds.
+After 5 seconds, Time resumes.
+Akio has sprinted far enough that the employee lost him already, but that left Akio breathless for a few seconds
+
+Akio (panting):
+Huff huff.. I.. I need a breather..
+
+Akio spots a fountain ahead of him, with benches
+Akio walks up there and sat on the bench, resting his legs
+
+Akio:
+Good lord..
+
+A figure spots him and walks up to him
+
+???:
+Hey there, you don’t seem like you are one of my employees.. Who are you?
+
+Akio doesn’t look up at him
+
+Akio:
+None of your business.. 
+
+???:
+Rude of you. Learn to respect your elders and just tell me.
+
+Akio:
+Like I said, it’s none of your business about who I am!-
+When Akio snapped and looked at him, he spots the man that looked similar to his target.
+
+Akio:
+H-Hans??
+
+Hans:
+First you ignored me, disrespected, and now you’re stalking me, how do you know my name?
+
+Akio:
+I.. well.. I uhh..
+
+Akio tries to think of something.. “A LIE.”
+
+Akio:
+I was sent here by the Government Operatives..
+
+Hans (excited):
+OHHH!! GOVERNMENT OPERATIVE?? Are you here to improve the security system of my PRECIOUSSS corporation?
+
+Akio:
+Y-yes yes! Exactly.. 
+
+Hans (excited):
+BRILLLIANTTT! Alright, to my office! We got A LOT to talk about! And this might be the perfect chance for me to present to you, G. Operatives, my NEWWWWW inventions made for WAR!
+
+Akio:
+Mhm.. sounds wonderful..
+
+Akio gets up slowly from the bench and starts walking behind Hans, walking towards an elevator. 
+Both of them went in the elevator
+
+Akio:
+Mhm.. Sooo… which floor are we heading to?
+
+Hans:
+3rd floor. We’ll have A LOTTTT of things to talk about!
+
+Akio:
+Right..
+
+The elevator remained awkward and silent; the silence was loud..
+But finally, the elevator door opens
+
+Hans(overly excited):
+WE’RE HERE!! Let’s go! Let’s go!
+Hans drags Akio to Hans’ office room
+Both of them stepped into the office, 
+
+11:58 AM August 26th, 2048. 
+INT. HANS’ OFFICE ROOM – MORNING
+
+Inside: A big-expanded room with countless technologies and invention on the shelves.
+
+Akio:
+Woah! You got a pretty big office.. 
+
+Hans:
+Thank you! I built and designed this room all by myself, by hand.
+
+Akio:
+That’s very impressive..
+
+Hans:
+Would you like a drink?
+
+Akio:
+Sure sure..
+
+Hans went through the mini-fridge under his desk
+
+Hans:
+Want some wine?
+
+Akio:
+No thanks.. I think i’ll just be good with normal water..
+
+Hans:
+That’s lame..
+
+Hans goes back up and hands Akio a bottle of water
+
+Hans:
+Here you go.
+
+Akio:
+Thanks.. So.. what invention are you gonna present to me first?
+
+Hans:
+Thought we’re here to talk about fixing up my security first?
+
+Akio:
+UH.. Well.. We’ll talk about that later. The G. Operatives would want to see your latest invention first! Especially your exoskeleton.
+
+Akio points at the exoskeleton around Han’s body
+
+Hans:
+Oh, these? They’re very fancy and neat invention I’ve ever made, made me to reach something humanity could never reach. Speed of Light.
+
+Akio:
+Speed of light. Interesting.. May I take a look at that at a.. Closer view?
+Akio’s plan to lie this out is slowly working, Hans hesitates for a second til he gets up and walks over the desk
+
+Hans:
+Have a look then.
+
+Akio gets up and walks up to Hans closer and inspects it, touching some parts
+
+Hans:
+Don’t get too handsy..
+
+Akio:
+My apologies.. But it’s just needed.. 
+
+Akio steps back 
+
+Akio:
+May you show me an example of usage of your exoskeleton suit?
+
+Hans:
+With pleasure.. 
+
+20 holograms appear in one single line, both in front of and behind Akio
+
+Akio:
+Woah?.. What are these holograms for?
+
+Hans smirks and in a speed of light. Hans vanished and started sprinting along the holograms that he had planted in order
+Akio was surprised and suddenly felt like he had been stabbed in the chest. 
+Akio coughs up blood
+Hans appears in front of him, holding a hidden knife
+
+Hans:
+Don’t think I know what your intentions are. Gracefilled. You’re after my exoskeleton suit and other inventions, aren’t you?
+
+Akio:
+Asshole..
+
+Akio points his revolver and shoots instantly, a clear, direct shot to Hans’ head,
+The holograms were planted in front of the bullet instantly, and deflecting the bullet at the speed of light, which caught Akio off guard, the bullet grazed Akio’s cheek
+
+Akio:
+Looks like lying couldn’t get me anywhere..
+
+Hans:
+I was just playing along with your game, now..
+Hans’ eyes gleam with pride as the holograms flicker, each one pulsing faintly like checkpoints in a race track.
+
+Hans:
+These holograms are just my rhythm markers. Each one represents a frame where I’ll run through, moving through them faster than your eyes can follow.
+
+Before Akio can respond, Hans vanishes again, his body blurring into streak of light blue light, the holograms ripple as he passes through them, each one glitching away,
+Akio spins, revolver raised but..
+Hans’ movements are too erratic, too fast.
+Akio fires three shots in rapid succession. The bullets slice the air, but Hans’ acceleration bends his trajectory,
+
+Hans:
+You fucking thought!
+
+He ricochets between holograms like a photon bouncing off mirrors; the bullet misses, embedding into the wall behind.
+
+Akio:
+Damn, you’re good..
+
+Hans vanishes and reappears at Akio’s flank, knife flashing about to land a successful stab, but
+Akio coats himself with Miracle Fist to reduce the damage
+
+Hans:
+Damn. Not cool.
+
+Hans pulls back and does a fake dash out, and kicks Akio away
+Akio spits blood, snarling.
+
+Akio:
+You smug bastard… You think I came here to beg?
+Akio slams the ground with Miracle Fist, electricity crackles around his body, coating him in a protective aura. 
+
+Akio:
+Try stabbing me now, asshole.
+
+Hans:
+Your arrogance is so aggravating.
+Hans dashes past Akio at the speed of light, and Akio’s been stabbed without realizing
+Hans dashes again, and again, afterimages chasing after him each time he dashes
+
+Akio:
+How about you fucking stab LIGHTNING.
+When Hans dashes again, Hans was paralyzed and shocked by the electricity from the protective aura from Miracle Fist
+
+Hans:
+F-Fuckk!
+
+Akio:
+I caught you now.. You’re as annoying as a mosquito.
+
+ swings his fist upward, releasing a surge of fire and electricity. The blast forces Hans to retreat, his holograms scattering like broken glass
+Hans darts again, faster than Akio’s eyes can track. But Akio grins savagely, his knuckles glowing crimson
+
+Akio:
+Scarlet STRIKE.
+
+The fist detonates with black-red spark energy, a strong powerful and impactful punch to Hans, warping space around his punch, The shockwave clips Hans mid-frame, sending him SKIDDING across the room.
+Hans’ gets up slowly, exoskeleton sparking
+
+Hans:
+Impressive.. But you’re still crawling compared to light..
+
+Akio laughs loudly, voice raw and furious
+
+Akio:
+Crawling? I’LL FUCKING BURY YOU!
+
+Behind him, his spirit: Crucified has been materialized. A spectral figure with the same appearance as his dead son. Time itself bends, the air thickening.
+Akio slams his hands against a random part of the ground, activating Time Bomb.
+Hans hesitates but, lunges forward, knife raised
+But the ground underneath detonates two seconds later with a concussive shockwave, BOOM.
+The blast knocks Hans off balance, his rhythm broken.
+Akio seizes the moment, and decides to use this moment as a perfect time to use..
+
+Akio:
+Be my fucking testing dummy.
+
+He pulls out the “Brute Mace” that was gifted by Aegis for winning against Fern; blood seeps from his wounded shoulder earlier, flowing into the weapon.
+The mace pulses alive, veins of crimson energy wrapping around its spikes.
+
+Akio:
+I’ll be the one who’ll dismantle that damn suit of yours.
+
+He swings the mace with brutal force, the blood manipulation extending its reach like a living whip.
+Hans barely dodges, his exoskeleton scraping against the crimson tendrils.
+Hans has realized that Akio gets stronger the more he takes damage.
+
+Hans (panting):
+You’re fucking insane.. 
+
+The room hums with tension.
+Hans vanishes again, this time not in a single blur, but in a cascade of afterimages.
+Twenty holograms ignite at once, forming a labyrinth of light, Akio swings his Mace wildly
+Blood tendrils lashing out, but Hans is already three steps ahead.
+The mace appears to be only cleaving nothing but air.
+
+Akio:
+WHERE’D YOU GO!
+
+Hans reappears behind him, knife grazing Akio’s ribs before disappearing again. Another strike lands at his thighs, then his shoulder.. Each cut shallow but deliberate, stacking damage and bleed frame by frame.
+Akio’s miracle fist surges, electricity shocking.. But Hans’ rhythm is flawless
+
+Hans:
+I’ve already carved wounds in you.. Twenty-four times, you haven’t even landed ONE.
+
+Akio slams his fist to the ground, triggering a Scarlet Strike, the explosion warps space. But Hans anticipates it.
+His holograms shift instantly, redirecting his path.
+He blitzes through the shockwave, untouched, and drives his knee into Akio’s chest.
+Akio coughs up blood, staggering. He summoned Crucified, his spirit, bending time to slow Hans for a moment. The air thickens, Hans’ movements dragging,and  Akio grins savagely.
+
+Akio:
+Got you.. You speedy-fuck
+
+But Hans smirked back.
+His exoskeleton hums louder, vents blasting steam. He accelerates harder, breaking through the time drag with sheer force.
+The holograms multiply by overlapping into a storm of afterimages
+
+Hans:
+It’s useless if I move faster than time itself.
+
+He plants a hologram directly on Akio’s revolver, when Akio fires, the bullet ricochets off the light barrier. Grazing his own cheek again.  Hans appears instantly at his side, knife pressed against his throat.
+Akio snarls, swinging his Brute Mace, but Hans pivots perfectly within the hologram rhythm, dodging every strike.
+He slashes Akio’s arm, forcing him to drop the weapon.
+
+Hans:
+You’re bleeding too much, and that mace feeds off your blood, doesn’t it? I’ll just drain you dry before it could even feed it off.
+
+Akio furious, tries to set a Time Bomb on Hans’ exoskeleton, his hands graze the armor..
+Did that land?
+Two seconds ticking down, but Hans aceelerates, sprinting through three holograms in a blink.
+The bombs detonates behind, harmless, the shockwave rattling only the walls.
+Hans towers over him, exoskeleton glowing, holograms circling like a cage
+
+Hans:
+You’re strong, Gracefilled.. But not enough.
+
+All of Hans’ holograms start following his movements, punching and stabbing Akio all at once
+24 holograms, all attacking Akio at once.
+
+Hans:
+Try hitting me back, you wanker! C’mon! C’mon!
+
+Akio tries everything, but he just gets stuck there, unable to move from constant attacks from all directions and angles.
+
+Akio (internal monologue):
+This ain’t good, if he keeps up.. I’m as good as dead. C’mon Akio.. think..
+
+Hans stops the relentless attacks and finishes with a powerful stab to Akio’s abdomen
+
+Hans:
+Give it up!
+
+Hans knocks Akio away, making Akio get on his knees, trying to recover and process what’s going on.
+
+Hans:
+Let me continue on humiliating you and overwhelming you with holograms.
+
+The barren battlefield trembles as Hans’ holograms ignite, scattering across the rocky terrain like shards of neon glass. His exoskeleton hums, vents screaming as he accelerates. In a blink, only streaks of blue energy mark his path.
+
+Akio:
+COME ON THEN! I’ll fucking break it anyway!
+
+Hans reappears mid-air, knife flashing, his movements so fast they blur into overlapping afterimages. He slashes across Akio’s chest, then vanishes again, reappearing behind him with another strike. Each cut is shallow but relentless, stacking damage frame by frame
+Hans blitzes forward, his speed creating shockwaves that hurl Akio backward. The impact sends him crashing into the barren ground, dust exploding around him.
+Akio staggers up, coughing blood, electricity flickering across his fists. He channels everything into a Scarlet Strike, his knuckles glowing crimson.
+
+Akio:
+It’s now.. OR NEVER.
+
+The punch detonates with a black-red spark shockwave, warping space itself. The blast tears through Hans’ holograms, shattering them into fragments. For a moment, Hans falters, rhythm disrupted.
+But then, his exoskeleton surges. The vents scream louder, and Hans accelerates beyond the shockwave, breaking through the distortion. He reappears mid-air, knee driving into Akio’s gut with bone-crushing force.
+Akio spits blood, body folding, hurled across the battlefield. He crashes into a boulder, shattering it.
+Hans lands gracefully, knife in hand, holograms reforming around him like a cage.
+
+Hans:
+You can scream, you can bleed, you can burn yourself alive with rage.. But you’ll catch me.
+
+The battlefield shakes as Hans’ holograms flare, scattering across the rocky terrain. His exoskeleton screams with power, vents blasting steam. In a blink, he’s gone, blue streaks of light tearing through the dust cloud.
+
+Akio braces, Miracle Fist crackling with electricity, blood dripping into the Brute Mace at his side. His spirit Crucified flickers behind him, chains rattling faintly.
+Hans blitzes forward, knife flashing. To Akio’s eyes, it’s already too late. The blade arcs towards his chest, the speed overwhelming
+
+Hans:
+End of the line.
+
+The knife thrusts in, the holograms collapsing around Akio like a cage. But in that instant, Akio’s eyes blaze scarlet. He screams, electricity detonating across his body.
+
+Akio:
+DO YOU REALLY WANNA END THIS NOW??
+
+His Miracle Fist surges, Scarlet Strike igniting. Mixed with time imbued from Crucified. With perfect timing, Akio drives his fist upward, smashing Hans directly in the face. The impact warps space, 
+Hans’ momentum shatters, the exoskeleton sparks violently, his head snapping back as the blow sends him spiraling through the air. The dust cloud erupts, rocks splitting under the shockwave
+
+Hans crashes into the ground, skidding across the terrain, holograms flickering erratically. For the first time, his rhythm is broken.
+Below Hans, a wormhole tears open slowly but not big enough yet.
+Reality distorts. A punch so divine it fractured the sky.
+
+Hans:
+That fist was so strong.. That you just created a random ass portal to another realm, huh..
+
+Hans spits out blood and staggers up, wiping blood from his mouth, eyes burning with fury. His exoskeleton hums louder, vents glowing red.
+
+Hans:
+You… actually landed one. Impressive. But one strike won’t save you.
+
+His exoskeleton suit starts overheating
+
+Hans:
+Ah.. fuck.. Seems like I should get into the climax stage of this mess soon..
+
+Hans drops his knife on the ground and pulls out something with both hands in his pockets.
+
+Akio:
+What are you..
+
+Hans’ exoskeleton vents flare, glowing red as the suit overheats. He starts sliding both hands into his pockets. When he pulls them out, he’s holding dual pistols, their barrels humming with unstable energy
+
+Akio:
+Hm? Never thought I’’d see someone from Englash.. pulling out guns instead of knives.
+
+Hans:
+Surprise?
+
+The pistols ignite, blue plasma coils around the barrels, crackling like miniature suns. Each shot isn’t just a bullet, but a superheated plasma round, tearing through the air with blinding trails.
+
+Akio (marrows his eyes):
+Obviously?
+
+Hans vanishes in a blur, pistols blazing. Plasma rounds streak across the battlefield, detonating on impact with explosive bursts of heat and light. The ground scorches, rocks melt, and shockwaves ripple outward.
+Akio roars, launching blood missiles to intercept. Crimson projectiles collide with plasma rounds mid-air, detonating in fiery explosions that light up the battlefield. The clash of red and blue energy paints the sky in chaotic brilliance.
+
+Hans darts between holograms, firing in rapid succession, each plasma shot bending like light itself. Akio counters with sheer aggression, his blood missiles tracking Hans’ movements, forcing him to dodge instead of dominate.
+
+Hans:
+Let’s see how long your body will last till it collapses!
+
+Hans accelerates harder, pistols glowing brighter, plasma rounds tearing through Akio’s defenses. Akio staggers, blood missiles detonating too close, scorching his skin. But he grins savagely, Miracle Fist glowing.
+
+Akio:
+HAHH!
+
+He drives his fist forward, detonating a shockwave that collides with Hans’ plasma barrage. The explosion warps space, hurling both fighters back, dust clouds rising like mountains.
+
+Hans skids across the ground, pistols smoking, exoskeleton sparking violently. He reloads with lightning speed, plasma coils flaring brighter.
+
+Hans:
+Keeping up well.. But you should fight smarter.. Not harder..
+
+Akio wipes blood from his mouth, Brute Mace pulsing with crimson veins.
+
+Akio:
+Who decided that?
+
+The battlefield is scorched, plasma rounds still glowing in the dust. Hans reloads his dual pistols, plasma coils humming hotter, his exoskeleton sparking violently from overheating.
+
+Akio spits blood, electricity crackling across his arms. He drops the Brute Mace, blood manipulation fading into the dirt. His fists ignite instead, Miracle Fist imbued fists, glowing with fire and electricity, layered in protective energy.
+
+Akio:
+I’ll show you then that your inventions are nothing but just toys for kids to play around with..
+
+Hans smirk, amused by Akio’s insults.
+Hans vanishes in a blur, pistols blazing. Plasma rounds streak like miniature suns, detonating on impact. Akio roars, charging forward bare‑fisted. His Miracle Fist coats his body, absorbing the plasma’s heat, sparks dancing across his skin.
+He punches through a plasma round mid‑air, the explosion scattering harmlessly against his aura. Another shot grazes his shoulder, but the Miracle Fist dulls the damage, leaving only a burn mark.
+
+Hans (surprised):
+You’re insane, charging plasma bare‑handed!
+
+Akio:
+RAHHHHHHHHH-
+
+He lunges, fists blazing with fire and electricity, swinging in brutal arcs. Hans dodges with frame‑perfect precision, pistols firing in blinding bursts. Each plasma shot collides with Akio’s fists, detonating in shockwaves that light up the battlefield.
+
+Hans spins, firing both pistols in a cross pattern. Plasma rounds streak toward Akio from opposite sides. Akio spits out blood, slamming his fists together, electricity arcs outward, forming a barrier that absorbs the blasts. He charges through the smoke, fists swinging wildly.
+
+Hans barely sidesteps, his exoskeleton screaming from the strain. He fires point‑blank, a plasma round grazing Akio’s ribs. Akio grits his teeth, Miracle Fist absorbing the worst of it, then drives his fist into Hans’ chest.
+The impact rattles Hans’ exoskeleton, sparks flying. He staggers back, pistols raised, but Akio presses forward, fists hammering like thunder.
+
+Akio:
+You can shoot light all you want; my fists will just fucking eat it anyway.
+
+Hans’ exoskeleton screams, vents glowing white-hot, plasma coils on his pistols surging dangerously.
+
+Hans (chuckles):
+My exoskeleton is crying out loud already.. damn..
+
+He spins his dual pistols, plasma energy overflowing, each round glowing like miniature suns. The air warps around him, heat waves distorting the battlefield.
+
+Akio:
+Go ahead, burn yourself out. Hans.
+
+Akio, battered and bloodied, clenches his fists. Miracle Fist coats his arms fully, electricity and fire surging together, his body glowing like a furnace. He grins savagely through the pain.
+
+Akio:
+I’ll still be standing here when you’re just ashes.
+
+Hans vanishes in a blur, firing in rapid succession. Plasma rounds streak across the room, detonating in blinding explosions. The ground melts, and shockwaves tear through the dust cloud.
+
+Akio charges forward bare‑fisted, Miracle Fist absorbing the plasma’s heat. Each shot scorches his skin, but he powers through, fists blazing with elemental fury. He punches through one plasma round, the explosion scattering harmlessly against his aura. Another grazes his ribs, but he keeps moving.
+Hans’ exoskeleton sputters, vents glowing red, his dual pistols overheated and useless. He drops them, breathing hard, and with a sigh, pulls another knife from his belt.
+
+Hans (sigh):
+You… actually pushed me this far. Impressive. But I’ll carve the end of this fight myself.
+
+Akio, battered and bloodied, clenches his fists. Miracle Fist surges with electricity, his knuckles glowing scarlet as he channels everything into his signature Scarlet Strike. His grin is savage, his voice raw.
+
+Akio:
+You’re so done, Hans. 
+
+Hans lunges forward, knife flashing, aiming straight for Akio’s chest. At the same instant, Akio drives upward, fist blazing with scarlet energy.
+Everything slows down as they’re about to clash.
+The two moves collide in a single heartbeat, Hans’ knife thrust inches from Akio’s ribs, Akio’s fist exploding upward toward Hans’ jaw.
+
+The shockwave detonates, warping space and time. Dust erupts, rocks shatter, the battlefield consumed in blinding light.
+When the dust clears, Hans’ knife lies shattered on the ground, fragments glowing faintly. His exoskeleton is broken, sparks flickering weakly. He collapses, blood streaming, his face mangled from the uppercut.
+
+Akio stands tall, fist still glowing faintly scarlet, chest heaving. The Miracle Fist aura fades, leaving him battered but victorious.
+
+Akio:
+Tried to stab me at the end? Should’ve known, you can’t outrun my fists in the end..
+
+He spits blood, grinning through exhaustion, as Hans lies defeated at his feet.
+
+But as Akio thought it was over. Hans’ holograms starts circling around Akio unexpectedly
+
+Akio:
+THE FUCK?
+
+Hans gets up in an instant and vanishes, as Hans is making his way through Akio, blue light flashing. Hans suddenly stops right at his track at the 18th hologram he’d planted.
+
+Akio:
+Huh?
+
+Hans:
+F-fuckk..
+
+It appears that Hans’ exoskeleton has been..
+
+Hans:
+Overheated.
+
+Hans collapses on the ground
+
+Akio, fists still faintly glowing, staggers forward. Each step is heavy, but his grin remains savage. He looms over Hans, staring down at the once‑untouchable speedster
+
+Hans:
+D-don’t.. You FUCKING dare..
+
+Akio spits blood, crouches, and grips the exoskeleton’s plating. With brute force, he rips the armor free, tearing away the suit piece by piece. Sparks fly, vents collapse, and Hans groans in helpless protest.
+
+Akio:
+All that speed, all that pride… and it still couldn’t save you.
+
+Akio holds the broken exoskeleton in his hands for a moment, inspecting it with contempt.
+
+Hans:
+HANDS OFF-
+
+He walks away, leaving Hans stripped of his invention, stripped of his pride.
+Akio’s footsteps as he disappears into the dust, victorious when he has completed his mission.
+
+To retrieve Hans’ exoskeleton suit.
+
+Akio walks away from Hans’ body, the shattered exoskeleton lying useless in the dust. His fists still glow faintly, the Miracle Fist aura flickering as his adrenaline fades. Each step is heavy, but his grin remains; he won.
+Then he notices it.
+
+Akio:
+Eh?..
+
+The wormhole he had accidentally formed earlier in the fight with his fist, an unstable tear in space, still lingers, pulsing faintly. Its edges ripple like liquid light, collapsing inward as if reality itself is stitching shut.
+
+The wormhole shudders one last time before closing completely. But as the dust clears, a lone figure stands where it had been.
+Tall, composed, and eerily familiar.
+
+Akio:
+Who are you and.. Why do you look so much like me?
+
+???:
+Where.. Am I?
+
+Akio:
+Uh.. J. Corp? Englash?
+
+???:
+Englash? What is that? J. Corp?.. 
+
+Akio (sigh):
+Do you have any idea how stupid you look right now? Plus why are you wearing stuff that cowboys wears?
+
+???:
+Because that’s where I come from?
+
+Akio stays silent for a second, thinking in his mind till he realizes.
+
+Akio:
+Hold up.. You don’t happen to walk in.. any weird glowing holes right?
+
+???:
+Weird way to describe its looks.. But yes? By accident.
+
+Akio:
+Then I got it.. You’re from another universe, it seems. What’s your name?
+
+Alberto:
+Alberto Rajta.
+
+Akio:
+Alberto huh.. Nice to meet you then, I’m Akio Jager. 
+
+Alberto:
+Also, what happened to you? You look so battered and beaten up?
+
+Akio:
+Don’t mind that.. I just got into a fight.. 
+
+Alberto:
+Shouldn’t we get you checked up first?
+
+Akio (ignores Alberto’s concerns):
+It seems you’re very clueless about how this world looks, c’mon.. Let’s go.
+
+Alberto sighs but follows Akio, walking behind him.
+Camera cuts back to Hans.
+
+He lies broken on the battlefield, exoskeleton stripped away, sparks flickering from the ruined suit. His breathing is shallow, blood dripping from his wounds. With trembling hands, Hans reaches into his pocket and pulls out a cracked phone
+He dials a number. The line clicks.
+
+Hans (weakly, voice strained):
+Benji.. Got a moment? I need a bit of help..
+
+The scene shifts, Benjamin Libertres, the middle brother, sits in a dimly lit apartment. Cigarette smoke curls around him, the ashtray overflowing. He’s dressed in a plain office shirt, sleeves rolled up, his revolver resting on the desk beside stacks of paperwork.
+
+Despite his ordinary life, his eyes are sharp, marksmanship honed from years past. He exhales smoke slowly, listening to Hans’ broken voice through the phone.
+
+Benjamin:
+Hans… you sound like hell. What the fuck did you get yourself into this time?
+
+Hans coughs, blood staining his lips.
+Hans (weakly, voice strained):
+
+Just get your ass here.. I know there’s only one left who can fix me and that’s you..
+
+Benjamin stubs out his cigarette, grabs his revolver, and pockets it. He looks out the window at the city lights, his expression torn between annoyance and concern.
+
+Benjamin (muttering):
+Always dragging me back into your mess.. Brother.
+The camera lingers on Benjamin as he steps out of his apartment, smoke trailing behind him. He’s no warrior like Hans, 
+
+The screen fades, leaving the tension hanging: Hans lying there broken.
+CHAPTER ENDS.`
+  },
+
+  6: {
+    t: "Chapter 5 — Day Ended",
+    c: "TBD"
+  },
+
+  7: {
+    t: "Chapter 6 — Creativity Sparks",
+    c: "TBD"
+  },
+
+  8: {
+    t: "Chapter 7 — Tears of Blood",
+    c: "TBD"
+  },
+
+  9: {
+    t: "Chapter 8 — The Imperfect Fate",
+    c: "TBD"
+  },
+  
+  10: {
+    t: "Chapter 9 — My Final Requiem",
+    c: "TBD"
+  },
+  
+  11: {
+    t: "Chapter 10 — Godslayer",
+    c: "TBD"
+  },
+};
+  
+
+
+function load(n){
+  document.getElementById('title').innerText = chapters[n].t;
+  document.getElementById('text').innerText = chapters[n].c;
+}
+</script>
+
+</script>
+</body>
+</html>
+

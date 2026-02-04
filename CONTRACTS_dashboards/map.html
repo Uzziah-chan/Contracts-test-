@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CONTRACTS | World Map</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0b0d12;color:#e5e7eb;font-family:Inter,sans-serif}
+#map{position:relative;max-width:900px;margin:3rem auto}
+img{width:100%;border-radius:1rem;border:1px solid #333}
+.marker{position:absolute;width:14px;height:14px;background:#8b5cf6;border-radius:50%;cursor:pointer}
+.info{max-width:900px;margin:auto;text-align:center;color:#9ca3af}
+</style>
+</head>
+<body>
+<div id="map">
+<img src="map-placeholder.png" alt="World Map">
+<div class="marker" style="top:40%;left:55%" onclick="show('Iron Accord City')"></div>
+<div class="marker" style="top:65%;left:30%" onclick="show('Severed Plains')"></div>
+</div>
+<div class="info" id="info">Click a location to reveal its contract history.</div>
+<script>
+function show(place){
+const lore={
+"Iron Accord City":"Corporate capital where contracts are enforced as absolute law.",
+"Severed Plains":"A dead zone where contracts collapse and power fails."
+};
+document.getElementById("info").innerText=lore[place];
+}
+</script>
+</body>
+</html>
